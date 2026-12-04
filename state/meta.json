@@ -1,6 +1,6 @@
 {
   "broker": "simulator",
-  "eligible": 495,
+  "eligible": 494,
   "last_rebalance": "2026-12-02",
   "last_run": "2026-12-03",
   "pending_sells": []
