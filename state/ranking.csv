@@ -1,498 +1,497 @@
 symbol,momentum,value,quality,score,trend_ok,rank,sector
-MU,2.0800,0.1096,0.8615,2.0357,False,1,Information Technology
-DELL,1.6852,0.0740,0.3941,1.5780,False,2,Information Technology
-MPC,1.1302,0.1363,0.2377,1.5343,True,3,Energy
-APA,0.8266,0.1376,0.3280,1.3269,False,4,Energy
-SNDK,3.1986,,,1.2000,False,5,Information Technology
-PSX,0.8364,0.1246,0.1824,1.1801,True,6,Energy
-HPQ,0.1940,0.0840,1.4819,0.9665,True,7,Information Technology
-HAS,0.5438,0.0573,1.1893,0.9481,True,8,Consumer Discretionary
-AMD,1.4971,0.0112,0.0543,0.9191,False,9,Information Technology
-BBY,0.4943,0.0683,1.0155,0.8988,True,10,Consumer Discretionary
-CL,0.2905,0.0260,1.9553,0.8670,True,11,Consumer Staples
-CF,0.6434,0.1216,-0.1114,0.8585,False,12,Materials
-ALL,0.3221,0.1653,-0.1727,0.8503,True,13,Financials
-MAS,0.3617,0.0541,1.3205,0.8326,True,14,Industrials
-MTD,0.2441,0.0268,1.9719,0.8326,True,15,Health Care
-DECK,-0.1224,0.0997,1.5297,0.8250,False,16,Consumer Discretionary
-NVDA,-0.0525,0.0712,1.7768,0.8080,False,17,Information Technology
-CLX,0.0953,0.0490,1.7761,0.7846,True,18,Consumer Staples
-VLO,1.0971,,,0.7820,True,19,Energy
-HPE,1.0252,0.0651,-0.1733,0.7740,False,20,Information Technology
-IT,-0.1641,0.0746,1.8260,0.7595,True,21,Information Technology
-NTAP,0.5574,0.0454,0.8736,0.7325,True,22,Information Technology
-FTNT,0.5699,0.0166,1.2221,0.7116,True,23,Information Technology
-MA,0.2340,0.0281,1.6507,0.7034,True,24,Financials
-SN,1.0034,,,0.7023,True,25,Consumer Discretionary
-HCA,0.0870,0.0635,1.3934,0.6959,True,26,Health Care
-KR,0.1543,0.0701,1.1523,0.6852,True,27,Consumer Staples
-EOG,0.4239,0.1035,0.1616,0.6769,False,28,Energy
-BKNG,-0.2355,0.0620,2.8229,0.6612,False,29,Consumer Discretionary
-MO,0.4078,0.0612,0.7517,0.6542,True,30,Consumer Staples
-FAST,0.3850,0.0233,1.3191,0.6444,True,31,Industrials
-DVA,0.5462,0.0827,0.1668,0.6436,False,32,Health Care
-FERG,0.1611,0.0409,1.3965,0.6089,True,33,Industrials
-DPZ,-0.1986,0.0495,2.8954,0.6088,True,34,Consumer Discretionary
-ECHO,-0.0171,0.2905,-0.3095,0.5899,False,35,Communication Services
-LLY,0.4535,0.0216,1.0911,0.5849,True,36,Health Care
-VTRS,0.8583,,,0.5789,True,37,Health Care
-STX,0.8566,,,0.5774,False,38,Information Technology
-RL,0.1133,0.0444,1.2865,0.5405,True,39,Consumer Discretionary
-LULU,-0.4273,0.1254,1.0993,0.5376,False,40,Consumer Discretionary
-EBAY,0.4983,0.0418,0.6159,0.5374,False,41,Consumer Discretionary
-LRCX,0.4060,0.0355,0.8458,0.5239,False,42,Information Technology
-BE,1.0680,0.0093,0.0116,0.5217,False,43,Industrials
-TGT,0.7793,,,0.5116,True,44,Consumer Staples
-CNC,0.8226,0.0473,-0.1250,0.5046,True,45,Health Care
-LOW,-0.0386,0.0511,1.3898,0.5043,True,46,Consumer Discretionary
-ORLY,-0.0330,0.0353,1.5851,0.4940,True,47,Consumer Discretionary
-ADBE,-0.3076,0.0833,1.3696,0.4829,False,48,Information Technology
-TXN,0.7425,,,0.4803,True,49,Information Technology
-AAPL,0.2791,0.0257,1.1162,0.4762,True,50,Information Technology
-HUM,0.7616,0.0243,0.2368,0.4671,True,51,Health Care
-WDC,0.7238,,,0.4644,False,52,Information Technology
-MSCI,0.2429,0.0284,1.1150,0.4631,True,53,Financials
-DVN,0.2001,0.0982,0.1658,0.4531,False,54,Energy
-P,0.4460,0.0076,1.0069,0.4457,True,55,Information Technology
-IDXX,0.0011,0.0205,1.6122,0.4364,True,56,Health Care
-AMAT,0.4410,0.0404,0.5223,0.4358,False,57,Information Technology
-PM,0.3574,0.0363,0.7279,0.4326,False,58,Consumer Staples
-ILMN,0.5783,0.0270,0.4550,0.4307,True,59,Health Care
-EIX,0.1009,0.1483,-0.4604,0.4135,False,60,Utilities
-CMCSA,0.0198,0.1256,0.0131,0.4127,True,61,Communication Services
-BMY,0.2831,0.0697,0.3164,0.4026,True,62,Health Care
-EXPE,-0.0467,0.0670,0.9526,0.4008,False,63,Consumer Discretionary
-OKTA,1.0286,0.0074,-0.1537,0.3983,True,64,Information Technology
-DLTR,0.1502,0.0550,0.7530,0.3943,True,65,Consumer Staples
-ABNB,0.4198,0.0290,0.6153,0.3841,True,66,Consumer Discretionary
-TWLO,0.6261,,,0.3813,False,67,Information Technology
-TRGP,0.6202,,,0.3763,True,68,Energy
-COP,0.4556,0.0694,-0.0614,0.3707,True,69,Energy
-CVX,0.4480,0.0641,0.0083,0.3611,True,70,Energy
-ELV,0.2778,0.0615,0.3257,0.3468,False,71,Health Care
-KLAC,0.3044,0.0286,0.7408,0.3417,False,72,Information Technology
-APP,-0.4245,0.0382,2.0902,0.3402,True,73,Communication Services
-NUE,0.6093,0.0595,-0.2753,0.3352,True,74,Materials
-SWK,0.5711,,,0.3345,True,75,Industrials
-AMGN,0.5146,0.0358,0.2295,0.3309,True,76,Health Care
-OXY,0.3902,0.0825,-0.2181,0.3301,False,77,Energy
-AZO,-0.0536,0.0505,1.0510,0.3297,False,78,Consumer Discretionary
-NEM,0.2631,0.0774,0.0712,0.3226,False,79,Materials
-MRVL,0.8285,0.0219,-0.1648,0.3205,False,80,Information Technology
-MPWR,0.5205,0.0141,0.5042,0.3179,True,81,Information Technology
-WST,0.5511,,,0.3175,True,82,Health Care
-EG,0.3671,0.1149,-0.6735,0.3161,True,83,Financials
-FICO,-0.5840,0.0546,3.0000,0.3152,False,84,Information Technology
-GRMN,0.4209,0.0363,0.3485,0.3098,True,85,Consumer Discretionary
-RVTY,0.5326,,,0.3017,True,86,Health Care
-CVS,0.1684,0.1033,-0.2007,0.2897,False,87,Health Care
-CRWD,0.7636,0.0005,0.1728,0.2786,True,88,Information Technology
-GWW,0.5045,,,0.2778,True,89,Industrials
-ITW,0.1679,0.0397,0.6751,0.2699,True,90,Industrials
-CASY,0.3438,0.0288,0.5021,0.2656,False,91,Consumer Staples
-FDX,0.4322,0.0600,-0.1103,0.2648,False,92,Industrials
-KEYS,0.4364,0.0296,0.3103,0.2604,False,93,Information Technology
-XOM,0.4226,0.0597,-0.1176,0.2513,False,94,Energy
-CCL,0.1922,0.0800,0.0065,0.2495,True,95,Consumer Discretionary
-GDDY,-0.1150,0.0724,0.6721,0.2477,True,96,Information Technology
-AMZN,0.1484,0.0477,0.5350,0.2415,True,97,Consumer Discretionary
-ACGL,0.1896,0.1163,-0.5314,0.2408,True,98,Financials
-CTAS,0.2342,0.0227,0.7309,0.2378,True,99,Industrials
-FIX,0.1390,0.0409,0.6394,0.2368,False,100,Industrials
-HD,0.0222,0.0413,0.8397,0.2337,True,101,Consumer Discretionary
-TRV,0.4513,,,0.2326,True,102,Financials
-LYB,0.4297,0.0779,-0.4333,0.2320,False,103,Materials
-CBOE,0.4932,0.0361,0.0431,0.2278,True,104,Financials
-BEN,0.6343,0.0587,-0.5489,0.2235,True,105,Financials
-MSI,0.4604,0.0225,0.2882,0.2223,True,106,Information Technology
-QCOM,-0.0158,0.0810,0.3075,0.2201,False,107,Information Technology
-URI,0.4255,,,0.2106,True,108,Industrials
-ANET,0.4859,0.0193,0.2624,0.2104,True,109,Information Technology
-PEP,-0.0092,0.0578,0.6090,0.2098,False,110,Consumer Staples
-DXCM,0.1893,0.0333,0.5944,0.2074,True,111,Health Care
-WSM,0.4198,,,0.2058,False,112,Consumer Discretionary
-WAB,0.4159,,,0.2024,True,113,Industrials
-STLD,0.4107,,,0.1980,False,114,Materials
-DG,0.1127,0.0563,0.3726,0.1936,True,115,Consumer Staples
-RF,0.0770,0.0974,-0.1562,0.1929,False,116,Financials
-MNST,0.2294,0.0251,0.6001,0.1886,False,117,Consumer Staples
-GOOGL,-0.0818,0.0678,0.5436,0.1848,False,118,Communication Services
-PPG,0.2749,0.0580,0.0301,0.1829,True,119,Materials
-GOOG,-0.0928,0.0687,0.5436,0.1820,False,120,Communication Services
-LVS,-0.3791,0.0655,1.1099,0.1808,False,121,Consumer Discretionary
-ABBV,0.3492,0.0200,0.4316,0.1780,True,122,Health Care
-HST,0.5608,0.0518,-0.4157,0.1768,True,123,Real Estate
-EXE,-0.2271,0.1393,-0.2410,0.1766,False,124,Energy
-STT,0.3830,,,0.1745,False,125,Financials
-MRNA,7.5667,-0.0274,-1.1527,0.1739,True,126,Health Care
-KO,0.4167,0.0349,0.0825,0.1729,True,127,Consumer Staples
-OTIS,-0.1030,0.0547,0.7451,0.1727,False,128,Industrials
-EXPD,0.2923,0.0383,0.2541,0.1695,True,129,Industrials
-SJM,0.3761,,,0.1686,True,130,Consumer Staples
-HON,0.1454,0.0871,-0.1892,0.1659,True,131,Industrials
-HIG,0.0675,0.1109,-0.4065,0.1589,False,132,Financials
-CMG,0.0796,0.0280,0.7446,0.1487,True,133,Consumer Discretionary
-CIEN,0.3344,0.0179,0.3962,0.1347,False,134,Information Technology
-SPG,0.3358,,,0.1343,True,135,Real Estate
-ROST,0.3350,,,0.1336,False,136,Consumer Discretionary
-SBUX,0.3344,,,0.1331,True,137,Consumer Discretionary
-EME,0.0656,0.0533,0.3713,0.1327,False,138,Industrials
-VEEV,0.3299,,,0.1293,True,139,Health Care
-REGN,0.3262,,,0.1262,True,140,Health Care
-ALLE,0.2058,0.0427,0.2488,0.1236,True,141,Industrials
-MRK,0.5520,0.0070,0.1303,0.1221,True,142,Health Care
-V,0.3167,,,0.1181,True,143,Financials
-DGX,0.4653,0.0370,-0.1576,0.1159,True,144,Health Care
-META,-0.0296,0.0444,0.6372,0.1156,True,145,Communication Services
-RCL,0.3130,,,0.1149,True,146,Consumer Discretionary
-KMB,0.0962,0.0479,0.3561,0.1149,True,147,Consumer Staples
-WELL,0.3130,,,0.1149,True,148,Real Estate
-FIS,-0.5319,0.2656,-0.3937,0.1126,False,149,Financials
-VRSN,0.3083,,,0.1109,True,150,Information Technology
-TER,0.3043,,,0.1075,False,151,Information Technology
-RDDT,-0.5563,0.0507,1.4882,0.1070,False,152,Communication Services
-UNP,0.3025,,,0.1060,True,153,Industrials
-SWKS,0.3002,,,0.1040,True,154,Information Technology
-SLB,0.2972,,,0.1014,False,155,Energy
-AOS,-0.0269,0.0549,0.4490,0.1009,True,156,Industrials
-AIZ,0.4658,0.0675,-0.6315,0.1003,True,157,Financials
-GL,0.2091,0.0965,-0.5845,0.0991,False,158,Financials
-INCY,0.2848,0.0168,0.4262,0.0989,True,159,Health Care
-ADSK,-0.1336,0.0367,0.8817,0.0892,False,160,Information Technology
-CI,0.1674,0.0841,-0.3514,0.0892,False,161,Health Care
-NCLH,-0.0218,0.0997,-0.2438,0.0834,True,162,Consumer Discretionary
-JNJ,0.3795,0.0246,0.0997,0.0798,True,163,Health Care
-DAL,0.3198,0.0645,-0.3675,0.0791,True,164,Industrials
-CPAY,0.4827,0.0393,-0.3072,0.0768,True,165,Financials
-ALGN,0.0456,0.0439,0.4231,0.0766,False,166,Health Care
-DRI,0.3187,0.0430,-0.0650,0.0749,True,167,Consumer Discretionary
-PG,0.2340,0.0375,0.1664,0.0739,True,168,Consumer Staples
-GEN,0.1299,0.0625,-0.0085,0.0717,True,169,Information Technology
-TDY,0.2614,,,0.0710,True,170,Information Technology
-NDSN,0.4105,0.0301,-0.0567,0.0703,True,171,Industrials
-CDW,0.1757,0.0465,0.1336,0.0698,True,172,Information Technology
-FFIV,0.2400,0.0303,0.2428,0.0665,True,173,Information Technology
-TMO,0.2552,,,0.0657,True,174,Health Care
-CINF,0.1933,0.0910,-0.5487,0.0654,True,175,Financials
-CHD,0.3573,0.0287,0.0481,0.0645,True,176,Consumer Staples
-UNH,0.2514,,,0.0625,False,177,Health Care
-COST,0.2512,0.0193,0.3716,0.0619,True,178,Consumer Staples
-CPT,0.0009,0.1089,-0.4663,0.0608,False,179,Real Estate
-ADM,0.2435,0.0791,-0.4826,0.0590,False,180,Consumer Staples
-HSIC,0.1653,0.0425,0.1864,0.0581,True,181,Health Care
-CRL,0.7587,0.0027,-0.3223,0.0580,True,182,Health Care
-OKE,0.2544,0.0688,-0.3572,0.0575,False,183,Energy
-VZ,0.2450,,,0.0571,True,184,Communication Services
-LMT,0.3273,0.0456,-0.1576,0.0563,True,185,Industrials
-CSCO,0.2788,0.0321,0.1170,0.0529,True,186,Information Technology
-PGR,0.1163,0.0866,-0.3826,0.0477,True,187,Financials
-VRTX,0.2303,,,0.0445,True,188,Health Care
-NXPI,0.1832,0.0498,0.0164,0.0436,True,189,Information Technology
-VLTO,0.2219,,,0.0374,True,190,Industrials
-SW,0.2197,,,0.0355,False,191,Materials
-ADI,0.4658,0.0301,-0.2328,0.0351,False,192,Information Technology
-RSG,0.2157,,,0.0321,True,193,Industrials
-NTRS,0.3185,0.0754,-0.6244,0.0316,False,194,Financials
-LH,0.4313,0.0318,-0.2017,0.0315,True,195,Health Care
-PFG,0.3026,0.0828,-0.7056,0.0303,False,196,Financials
-PLTR,-0.0825,0.0082,1.0671,0.0281,True,197,Information Technology
-MET,0.3247,0.0778,-0.6806,0.0272,True,198,Financials
-ZBRA,0.2069,,,0.0247,True,199,Information Technology
-MCO,0.0800,0.0326,0.4111,0.0237,True,200,Financials
-MKC,-0.2437,0.1135,-0.1721,0.0204,False,201,Consumer Staples
-FOX,-0.0343,0.0737,0.0058,0.0145,True,202,Communication Services
-PTC,0.1166,0.0456,0.1315,0.0119,True,203,Information Technology
-VTR,0.1919,,,0.0119,True,204,Real Estate
-WAT,0.1897,,,0.0100,True,205,Health Care
-LUV,0.1878,,,0.0084,True,206,Industrials
-PANW,0.7334,0.0013,-0.3648,0.0071,True,207,Information Technology
-PYPL,-0.0189,0.0918,-0.3019,0.0051,True,208,Financials
-UPS,0.1821,,,0.0036,True,209,Industrials
-CSX,0.4121,0.0378,-0.3185,0.0012,True,210,Industrials
-FDS,0.1781,0.0431,0.0293,0.0000,True,211,Financials
-USB,0.1769,,,-0.0009,False,212,Financials
-CTSH,-0.2118,0.0852,0.1301,-0.0013,True,213,Information Technology
-AMP,0.0597,0.0897,-0.4310,-0.0019,False,214,Financials
-FCX,0.3498,0.0453,-0.3213,-0.0030,False,215,Materials
-WMB,0.1739,,,-0.0035,False,216,Energy
-CB,0.2602,0.0755,-0.6005,-0.0059,True,217,Financials
-IEX,0.3781,0.0310,-0.1768,-0.0074,True,218,Industrials
-ZBH,0.1668,,,-0.0095,True,219,Health Care
-HSY,0.0017,0.0485,0.2518,-0.0097,False,220,Consumer Staples
-WRB,0.1660,,,-0.0102,True,221,Financials
-RTX,0.1646,,,-0.0114,True,222,Industrials
-HAL,0.1496,0.0761,-0.4203,-0.0121,False,223,Energy
-WM,0.1636,,,-0.0122,True,224,Industrials
-MAR,0.5045,0.0232,-0.3056,-0.0123,True,225,Consumer Discretionary
-DDOG,0.2194,0.0038,0.4938,-0.0123,False,226,Information Technology
-ODFL,0.0884,0.0316,0.3314,-0.0128,False,227,Industrials
-WEC,0.1626,,,-0.0130,True,228,Utilities
-APH,0.1518,0.0303,0.2169,-0.0211,False,229,Information Technology
-EL,0.0580,0.0089,0.6932,-0.0227,True,230,Consumer Staples
-PHM,0.0211,0.0760,-0.2080,-0.0228,True,231,Consumer Discretionary
-AVY,0.0809,0.0500,0.0574,-0.0233,True,232,Materials
-STZ,-0.0011,0.0765,-0.1792,-0.0252,True,233,Consumer Staples
-PNC,0.1578,0.0896,-0.6656,-0.0286,False,234,Financials
-SO,0.1435,,,-0.0293,True,235,Utilities
-TPR,0.1432,,,-0.0296,False,236,Consumer Discretionary
-MDLZ,0.2817,0.0473,-0.2854,-0.0304,True,237,Consumer Staples
-A,0.2426,0.0278,0.0639,-0.0317,True,238,Health Care
-VRT,0.1366,,,-0.0352,False,239,Industrials
-YUM,0.1297,,,-0.0411,True,240,Consumer Discretionary
-MMM,0.1562,0.0350,0.0936,-0.0427,True,241,Industrials
-FOXA,-0.0436,0.0662,0.0058,-0.0444,True,242,Communication Services
-TROW,0.1251,,,-0.0450,False,243,Financials
-EW,0.2608,0.0161,0.1700,-0.0458,True,244,Health Care
-Q,0.4710,0.0242,-0.3346,-0.0476,False,245,Information Technology
-XEL,0.1206,,,-0.0488,False,246,Utilities
-WMT,0.1197,,,-0.0496,True,247,Consumer Staples
-DIS,0.1153,,,-0.0533,True,248,Communication Services
-VMRK,0.1146,,,-0.0539,True,249,Real Estate
-MTB,0.0983,0.0938,-0.6719,-0.0539,False,250,Financials
-PAYX,0.0676,0.0434,0.1047,-0.0565,True,251,Industrials
-COR,0.0328,0.0501,0.0704,-0.0570,True,252,Health Care
-PODD,-0.4918,0.0456,1.0885,-0.0590,False,253,Health Care
-GEV,0.1206,0.0515,-0.1213,-0.0626,False,254,Industrials
-KEY,0.0758,0.0955,-0.6781,-0.0647,False,255,Financials
-PRU,0.1142,0.0934,-0.7193,-0.0650,False,256,Financials
-HLT,0.3916,0.0198,-0.1628,-0.0651,True,257,Consumer Discretionary
-C,0.1412,0.0890,-0.7088,-0.0670,False,258,Financials
-DE,0.4921,0.0275,-0.4629,-0.0674,True,259,Industrials
-UAL,0.0987,,,-0.0675,True,260,Industrials
-SHW,0.0982,,,-0.0679,True,261,Materials
-MSFT,0.0959,0.0402,0.0749,-0.0683,False,262,Information Technology
-ULTA,0.0973,,,-0.0686,True,263,Consumer Discretionary
-LII,-0.2984,0.0611,0.4899,-0.0693,False,264,Industrials
-SNA,0.0964,,,-0.0693,False,265,Industrials
-JCI,0.2595,0.0345,-0.1489,-0.0719,False,266,Industrials
-FSLR,-0.3208,0.1175,-0.2891,-0.0727,False,267,Information Technology
-ROP,0.0905,,,-0.0744,True,268,Information Technology
-LIN,0.3541,0.0291,-0.2562,-0.0776,True,269,Materials
-BNY,0.3127,0.0614,-0.6518,-0.0803,False,270,Financials
-SOLV,0.0821,,,-0.0816,True,271,Health Care
-ED,0.2800,0.0519,-0.4608,-0.0825,True,272,Utilities
-CFG,0.1508,0.0846,-0.6959,-0.0827,False,273,Financials
-UDR,0.0804,,,-0.0830,True,274,Real Estate
-NFLX,-0.3039,0.0587,0.5036,-0.0838,False,275,Communication Services
-KDP,0.3366,0.0318,-0.2781,-0.0846,True,276,Consumer Staples
-SYY,0.0761,,,-0.0866,False,277,Consumer Staples
-WTW,0.0748,,,-0.0877,True,278,Financials
-BF-B,0.0172,0.0530,-0.0101,-0.0885,True,279,Consumer Staples
-ACN,-0.0413,0.0538,0.0824,-0.0898,True,280,Information Technology
-TT,0.0719,,,-0.0902,False,281,Industrials
-ADP,0.2156,0.0352,-0.1192,-0.0906,True,282,Industrials
-T,-0.0438,0.0813,-0.3186,-0.0944,False,283,Communication Services
-TSN,0.0652,,,-0.0959,True,284,Consumer Staples
-RJF,0.0153,0.0747,-0.3361,-0.0966,False,285,Financials
-JKHY,-0.0375,0.0448,0.1807,-0.1011,False,286,Financials
-ECL,0.2089,0.0237,0.0313,-0.1031,True,287,Materials
-XYZ,0.3544,0.0098,-0.0332,-0.1034,True,288,Financials
-CDNS,-0.0260,0.0164,0.5615,-0.1050,False,289,Information Technology
-EQT,-0.0686,0.0840,-0.3405,-0.1072,False,290,Energy
-BIIB,0.4272,0.0077,-0.1454,-0.1077,True,291,Health Care
-HWM,0.1669,0.0223,0.1111,-0.1115,False,292,Industrials
-TFC,0.0454,,,-0.1127,False,293,Financials
-ON,0.3361,0.0275,-0.2781,-0.1140,False,294,Information Technology
-JBHT,0.1578,0.0305,0.0014,-0.1150,False,295,Industrials
-NWSA,0.0349,0.0414,0.0611,-0.1184,False,296,Communication Services
-PKG,0.2803,0.0330,-0.2697,-0.1203,True,297,Materials
-PNW,0.2930,0.0524,-0.5788,-0.1232,False,298,Utilities
-BALL,0.3913,0.0301,-0.4389,-0.1243,True,299,Materials
-FTV,0.2430,0.0313,-0.1849,-0.1244,True,300,Industrials
-SPGI,0.0292,,,-0.1266,True,301,Financials
-TKO,0.0291,,,-0.1267,True,302,Communication Services
-MGM,-0.1003,0.0792,-0.2576,-0.1278,False,303,Consumer Discretionary
-NKE,-0.4022,0.0605,0.5600,-0.1289,False,304,Consumer Discretionary
-SBAC,0.0243,,,-0.1308,False,305,Real Estate
-BRK-B,0.1994,0.0620,-0.5669,-0.1328,True,306,Financials
-GILD,0.4334,-0.0182,0.1622,-0.1333,True,307,Health Care
-MRSH,0.1721,0.0388,-0.1842,-0.1339,True,308,Financials
-BDX,0.4021,0.0230,-0.3807,-0.1358,True,309,Health Care
-EMR,0.2331,0.0296,-0.1721,-0.1381,True,310,Industrials
-JPM,0.1286,0.0757,-0.6499,-0.1396,False,311,Financials
-NVR,-0.2144,0.0650,0.1306,-0.1396,False,312,Consumer Discretionary
-REG,0.1804,0.0370,-0.1881,-0.1405,False,313,Real Estate
-TXT,0.0108,,,-0.1422,False,314,Industrials
-GS,0.0575,0.0863,-0.6791,-0.1428,False,315,Financials
-PWR,0.3163,0.0178,-0.1644,-0.1430,False,316,Industrials
-PSA,0.3064,0.0281,-0.2996,-0.1449,True,317,Real Estate
-EQIX,0.4765,0.0168,-0.4496,-0.1467,False,318,Real Estate
-KMI,0.2328,0.0490,-0.4717,-0.1476,False,319,Energy
-MCK,0.3320,0.0358,-0.4625,-0.1480,True,320,Health Care
-GNRC,0.1647,0.0238,0.0137,-0.1482,False,321,Industrials
-DHI,-0.0417,0.0697,-0.2719,-0.1484,False,322,Consumer Discretionary
-CAH,0.4130,0.0287,-0.5151,-0.1510,True,323,Health Care
-ROK,-0.0003,,,-0.1516,False,324,Industrials
-DOV,0.0935,0.0415,-0.1204,-0.1524,False,325,Industrials
-STE,-0.0014,,,-0.1526,True,326,Health Care
-BG,0.1159,0.0658,-0.5207,-0.1566,False,327,Consumer Staples
-GLW,0.2855,0.0242,-0.2333,-0.1580,False,328,Information Technology
-EVRG,0.2322,0.0515,-0.5347,-0.1604,False,329,Utilities
-IQV,0.2315,0.0312,-0.2655,-0.1724,True,330,Health Care
-BKR,0.0446,0.0604,-0.3488,-0.1734,False,331,Energy
-GEHC,-0.0202,0.0562,-0.1715,-0.1742,True,332,Health Care
-MS,0.0847,0.0748,-0.6349,-0.1759,False,333,Financials
-SNPS,-0.0288,,,-0.1759,False,334,Information Technology
-MDT,0.0418,0.0434,-0.1043,-0.1760,True,335,Health Care
-J,0.1739,0.0232,-0.0537,-0.1763,True,336,Industrials
-VRSK,-0.0300,,,-0.1769,True,337,Industrials
-KIM,0.3211,0.0423,-0.6006,-0.1776,True,338,Real Estate
-WFC,-0.0326,,,-0.1792,False,339,Financials
-VMC,-0.0345,,,-0.1807,True,340,Materials
-CAT,-0.0140,0.0452,-0.0425,-0.1828,False,341,Industrials
-PH,0.1008,0.0307,-0.0459,-0.1842,False,342,Industrials
-VICI,-0.0386,,,-0.1842,False,343,Real Estate
-FISV,-0.0401,,,-0.1855,False,344,Financials
-RMD,-0.0438,,,-0.1887,True,345,Health Care
-TDG,-0.0444,,,-0.1892,True,346,Industrials
-CMI,-0.1077,0.0556,-0.0380,-0.1904,False,347,Industrials
-LYV,0.2978,-0.0006,0.0288,-0.1921,True,348,Communication Services
-AIG,0.0470,0.0773,-0.6398,-0.1935,False,349,Financials
-TPL,-0.0500,,,-0.1939,False,350,Energy
-AFL,0.2043,0.0549,-0.6109,-0.1972,True,351,Financials
-FITB,0.1822,0.0603,-0.6565,-0.2008,False,352,Financials
-TTWO,-0.0598,,,-0.2023,True,353,Communication Services
-PCG,-0.1199,0.0944,-0.6033,-0.2036,False,354,Utilities
-NDAQ,0.2053,0.0315,-0.2919,-0.2044,True,355,Financials
-AMCR,0.1312,0.0530,-0.4672,-0.2049,True,356,Materials
-JBL,0.1266,0.0412,-0.2905,-0.2055,False,357,Information Technology
-AON,-0.0029,0.0544,-0.2482,-0.2076,False,358,Financials
-TYL,-0.0664,,,-0.2079,True,359,Information Technology
-FANG,0.1484,0.0415,-0.3420,-0.2091,False,360,Energy
-HUBB,-0.0017,0.0390,-0.0334,-0.2098,False,361,Industrials
-PFE,0.2189,0.0244,-0.2276,-0.2112,True,362,Health Care
-FE,0.0903,0.0443,-0.2820,-0.2117,False,363,Utilities
-AEE,0.1831,0.0507,-0.5450,-0.2126,False,364,Utilities
-L,0.0886,0.0664,-0.5995,-0.2127,False,365,Financials
-NEE,0.0812,0.0650,-0.5665,-0.2132,False,366,Utilities
-AME,0.1999,0.0309,-0.2949,-0.2145,False,367,Industrials
-BAC,-0.0480,0.0900,-0.6983,-0.2162,False,368,Financials
-WY,-0.0794,,,-0.2190,False,369,Real Estate
-INTU,-0.4755,0.0621,0.4775,-0.2192,False,370,Information Technology
-FRT,0.2097,0.0446,-0.5209,-0.2197,False,371,Real Estate
-NOC,0.0042,0.0552,-0.3032,-0.2217,True,372,Industrials
-LDOS,-0.2808,0.0793,-0.1381,-0.2248,True,373,Industrials
-SYK,-0.0890,,,-0.2271,False,374,Health Care
-TEL,-0.0915,,,-0.2292,False,375,Information Technology
-DUK,0.1591,0.0522,-0.5595,-0.2297,True,376,Utilities
-SRE,-0.0953,,,-0.2325,False,377,Utilities
-HBAN,-0.0609,0.0877,-0.6785,-0.2338,False,378,Financials
-IRM,0.3592,0.0145,-0.3968,-0.2368,False,379,Real Estate
-AEP,0.1666,0.0485,-0.5413,-0.2397,False,380,Utilities
-TMUS,-0.1044,,,-0.2402,False,381,Communication Services
-LNT,0.1714,0.0495,-0.5731,-0.2435,False,382,Utilities
-BR,-0.1307,0.0483,-0.0129,-0.2471,True,383,Industrials
-ETR,0.2217,0.0407,-0.5464,-0.2475,False,384,Utilities
-GD,0.0924,0.0451,-0.3750,-0.2482,True,385,Industrials
-UHS,-0.1139,,,-0.2483,True,386,Health Care
-TJX,-0.1154,,,-0.2496,False,387,Consumer Discretionary
-COF,-0.1613,0.0926,-0.6035,-0.2508,False,388,Financials
-ETN,0.0320,0.0305,-0.0666,-0.2539,False,389,Industrials
-D,0.2087,0.0447,-0.5953,-0.2547,False,390,Utilities
-GE,0.2151,0.0263,-0.3439,-0.2555,True,391,Industrials
-ES,0.0912,0.0532,-0.5087,-0.2572,False,392,Utilities
-MCD,-0.0977,0.0445,-0.0436,-0.2592,True,393,Consumer Discretionary
-SMCI,-0.1281,,,-0.2604,False,394,Information Technology
-HII,-0.0166,0.0606,-0.4320,-0.2633,False,395,Industrials
-SYF,-0.1336,,,-0.2651,False,396,Financials
-TSLA,-0.1343,,,-0.2656,False,397,Consumer Discretionary
-EXC,0.0831,0.0558,-0.5562,-0.2687,False,398,Utilities
-AVGO,-0.1578,0.0251,0.3209,-0.2708,False,399,Information Technology
-EXR,0.2848,0.0306,-0.5665,-0.2716,True,400,Real Estate
-WDAY,-0.1418,,,-0.2721,True,401,Information Technology
-GM,0.1075,0.0544,-0.6066,-0.2810,True,402,Consumer Discretionary
-IR,0.0514,0.0400,-0.3022,-0.2832,True,403,Industrials
-CVNA,-0.2102,0.0268,0.3629,-0.2841,True,404,Consumer Discretionary
-UBER,-0.1602,,,-0.2877,False,405,Industrials
-CHRW,-0.1458,0.0379,0.0691,-0.2922,False,406,Industrials
-DOC,0.3017,0.0268,-0.5913,-0.2939,True,407,Real Estate
-CRM,-0.1678,,,-0.2942,False,408,Information Technology
-NSC,0.1425,0.0362,-0.4399,-0.2956,True,409,Industrials
-DTE,0.1116,0.0480,-0.5579,-0.2974,False,410,Utilities
-AMT,0.0983,0.0376,-0.3853,-0.2984,True,411,Real Estate
-FLEX,0.0956,0.0397,-0.4129,-0.2992,False,412,Information Technology
-NI,0.1317,0.0436,-0.5411,-0.3021,False,413,Utilities
-PPL,0.0893,0.0494,-0.5516,-0.3044,False,414,Utilities
-AWK,0.1868,0.0367,-0.5509,-0.3064,True,415,Utilities
-GPC,-0.0306,0.0021,0.3412,-0.3078,True,416,Consumer Discretionary
-VST,-0.1874,,,-0.3108,False,417,Utilities
-ATO,0.0713,0.0498,-0.5429,-0.3130,False,418,Utilities
-BX,-0.1887,0.0373,0.1068,-0.3146,False,419,Financials
-CME,0.2320,0.0378,-0.6766,-0.3190,True,420,Financials
-IBKR,0.2410,0.0351,-0.6583,-0.3209,False,421,Financials
-ICE,0.1410,0.0412,-0.5699,-0.3236,True,422,Financials
-CNP,0.1126,0.0415,-0.5278,-0.3261,False,423,Utilities
-EFX,-0.1165,0.0333,0.0053,-0.3276,True,424,Industrials
-SCHW,-0.0220,0.0641,-0.6127,-0.3283,False,425,Financials
-AXP,-0.1300,0.0573,-0.3190,-0.3292,False,426,Financials
-IBM,-0.1844,0.0437,-0.0301,-0.3319,True,427,Information Technology
-COHR,0.1877,0.0202,-0.3726,-0.3333,False,428,Information Technology
-DD,0.2821,0.0184,-0.5194,-0.3337,True,429,Industrials
-CRH,-0.2222,0.0573,-0.1627,-0.3346,False,430,Materials
-BLK,0.1505,0.0387,-0.5760,-0.3353,True,431,Financials
-APD,0.3669,0.0076,-0.5578,-0.3521,True,432,Materials
-ABT,-0.0860,0.0252,0.0126,-0.3531,True,433,Health Care
-DASH,-0.1908,0.0133,0.3674,-0.3563,False,434,Consumer Discretionary
-RKT,-0.2495,,,-0.3637,True,435,Financials
-CPRT,-0.1791,0.0522,-0.2441,-0.3701,True,436,Industrials
-APTV,-0.4983,0.0998,-0.3546,-0.3729,False,437,Consumer Discretionary
-CBRE,-0.1409,0.0336,-0.0853,-0.3885,False,438,Real Estate
-IFF,0.2921,0.0042,-0.4559,-0.3908,True,439,Materials
-ZTS,-0.2849,,,-0.3938,False,440,Health Care
-LHX,-0.0207,0.0406,-0.4209,-0.3957,False,441,Industrials
-INVH,0.0613,0.0414,-0.5824,-0.3961,False,442,Real Estate
-TSCO,-0.2913,,,-0.3992,True,443,Consumer Discretionary
-ISRG,-0.1914,0.0192,0.1913,-0.3997,False,444,Health Care
-AJG,0.1835,0.0226,-0.5479,-0.4024,True,445,Financials
-COO,-0.2206,0.0499,-0.2145,-0.4073,False,446,Health Care
-AKAM,0.0027,0.0239,-0.2495,-0.4082,False,447,Information Technology
-WYNN,-0.3042,,,-0.4102,False,448,Consumer Discretionary
-PCAR,-0.0237,0.0470,-0.5383,-0.4105,False,449,Industrials
-XYL,-0.3054,,,-0.4112,False,450,Industrials
-DHR,0.0288,0.0259,-0.3329,-0.4118,True,451,Health Care
-GPN,0.2639,0.0060,-0.4823,-0.4153,True,452,Financials
-LEN,-0.2646,0.0687,-0.4246,-0.4165,False,453,Consumer Discretionary
-TRMB,-0.3151,,,-0.4195,False,454,Information Technology
-CMS,0.0261,0.0396,-0.5707,-0.4329,False,455,Utilities
-BXP,-0.0560,0.0527,-0.6116,-0.4334,True,456,Real Estate
-ROL,-0.3345,,,-0.4360,False,457,Industrials
-MCHP,-0.0694,0.0227,-0.1610,-0.4366,False,458,Information Technology
-NRG,-0.4116,0.0589,-0.0916,-0.4517,False,459,Utilities
-PEG,-0.0313,0.0466,-0.6113,-0.4535,False,460,Utilities
-HRL,-0.0241,0.0320,-0.4351,-0.4636,False,461,Consumer Staples
-BRO,-0.0696,0.0417,-0.5013,-0.4677,True,462,Financials
-PLD,0.0339,0.0356,-0.6022,-0.4677,False,463,Real Estate
-ORCL,-0.4166,0.0673,-0.2384,-0.4681,False,464,Information Technology
-PNR,-0.3315,0.0524,-0.1823,-0.4699,False,465,Industrials
-HOOD,-0.3765,,,-0.4717,False,466,Financials
-ESS,0.1162,0.0197,-0.5379,-0.4750,False,467,Real Estate
-OMC,0.1956,0.0105,-0.5642,-0.4811,True,468,Communication Services
-CEG,-0.2379,0.0518,-0.3770,-0.4849,False,469,Utilities
-O,0.1040,0.0245,-0.6084,-0.4859,False,470,Real Estate
-CHTR,-0.3609,0.0611,-0.2949,-0.4888,True,471,Communication Services
-NOW,-0.3981,,,-0.4901,False,472,Information Technology
-DLR,0.1681,0.0142,-0.6022,-0.4974,False,473,Real Estate
-BSX,-0.5132,0.0536,0.0545,-0.5060,False,474,Health Care
-INTC,0.5326,-0.0425,-0.5654,-0.5514,False,475,Information Technology
-BAX,0.4445,-0.0461,-0.3632,-0.5566,True,476,Health Care
-MAA,-0.0596,0.0282,-0.5236,-0.5602,False,477,Real Estate
-ALB,-0.2713,0.0521,-0.5479,-0.5914,False,478,Materials
-CCI,0.0332,0.0290,-0.9179,-0.6601,True,479,Real Estate
-MLM,-0.1557,0.0249,-0.5395,-0.6720,True,480,Materials
-BA,-0.1217,0.0587,-1.1303,-0.6909,False,481,Industrials
-ARES,-0.1946,0.0092,-0.3438,-0.7188,True,482,Financials
-DOW,0.3683,-0.0455,-0.6285,-0.7410,False,483,Materials
-KKR,-0.2891,0.0366,-0.7173,-0.7895,False,484,Financials
-AXON,-0.4451,0.0082,-0.0896,-0.8205,False,485,Industrials
-IVZ,0.0873,-0.0240,-0.6153,-0.8290,False,486,Financials
-LITE,0.7707,-0.1608,-1.0312,-0.8766,False,487,Information Technology
-CSGP,-0.5540,0.0130,-0.1243,-0.8969,False,488,Real Estate
-CARR,0.0383,-0.0411,-0.4885,-0.9268,False,489,Industrials
-APO,-0.1649,-0.0155,-0.7689,-1.0582,False,490,Financials
-GIS,-0.2000,-0.0495,-0.3369,-1.1155,False,491,Consumer Staples
-COIN,-0.5046,-0.0281,-0.4411,-1.2791,False,492,Financials
-KHC,0.0483,-0.1156,-0.5928,-1.2867,True,493,Consumer Staples
-IP,-0.0815,-0.2091,-0.4170,-1.3151,False,494,Materials
-ARE,0.0284,-0.2147,-0.7025,-1.3548,False,495,Real Estate
-MOS,-0.0138,-0.1756,-0.7565,-1.4159,False,496,Materials
-F,-0.0434,-0.1679,-0.7614,-1.4433,False,497,Consumer Discretionary
+MU,2.2313,0.1096,0.8615,2.0357,False,1,Information Technology
+MPC,1.2580,0.1363,0.2377,1.7044,True,2,Energy
+DELL,1.6786,0.0740,0.3941,1.5780,False,3,Information Technology
+APA,0.9215,0.1376,0.3280,1.4529,False,4,Energy
+PSX,0.9121,0.1246,0.1824,1.2892,True,5,Energy
+SNDK,3.2924,,,1.2000,False,6,Information Technology
+HPQ,0.2325,0.0840,1.4819,1.0113,True,7,Information Technology
+VLO,1.2903,,,1.0094,True,8,Energy
+AMD,1.5337,0.0112,0.0543,0.9968,False,9,Information Technology
+HAS,0.5119,0.0573,1.1893,0.9463,True,10,Consumer Discretionary
+BBY,0.4921,0.0683,1.0155,0.9214,True,11,Consumer Discretionary
+CL,0.3028,0.0260,1.9553,0.8928,True,12,Consumer Staples
+ALL,0.3106,0.1653,-0.1727,0.8562,True,13,Financials
+HPE,1.0595,0.0651,-0.1733,0.8550,False,14,Information Technology
+CF,0.6028,0.1216,-0.1114,0.8537,False,15,Materials
+MTD,0.2477,0.0268,1.9719,0.8484,True,16,Health Care
+MAS,0.3474,0.0541,1.3205,0.8380,True,17,Industrials
+DECK,-0.1419,0.0997,1.5297,0.8023,False,18,Consumer Discretionary
+CLX,0.1059,0.0490,1.7761,0.7995,True,19,Consumer Staples
+NVDA,-0.0674,0.0712,1.7768,0.7928,False,20,Information Technology
+NTAP,0.5922,0.0454,0.8736,0.7914,True,21,Information Technology
+EOG,0.5124,0.1035,0.1616,0.7777,False,22,Energy
+SN,1.0093,,,0.7568,True,23,Consumer Discretionary
+IT,-0.1785,0.0746,1.8260,0.7394,True,24,Information Technology
+FTNT,0.5473,0.0166,1.2221,0.7195,True,25,Information Technology
+MO,0.4291,0.0612,0.7517,0.6937,True,26,Consumer Staples
+KR,0.1397,0.0701,1.1523,0.6803,True,27,Consumer Staples
+HCA,0.0365,0.0635,1.3934,0.6555,True,28,Health Care
+MA,0.1635,0.0281,1.6507,0.6520,True,29,Financials
+BKNG,-0.2421,0.0620,2.8229,0.6447,False,30,Consumer Discretionary
+FAST,0.3421,0.0233,1.3191,0.6252,True,31,Industrials
+FERG,0.1592,0.0409,1.3965,0.6157,True,32,Industrials
+STX,0.8475,,,0.6112,False,33,Information Technology
+DPZ,-0.1914,0.0495,2.8954,0.6064,True,34,Consumer Discretionary
+VTRS,0.8293,,,0.5949,True,35,Health Care
+DVA,0.4385,0.0827,0.1668,0.5738,False,36,Health Care
+LLY,0.4134,0.0216,1.0911,0.5715,True,37,Health Care
+LRCX,0.4116,0.0355,0.8458,0.5493,False,38,Information Technology
+ECHO,-0.0686,0.2905,-0.3095,0.5434,False,39,Communication Services
+BE,1.0214,0.0093,0.0116,0.5321,False,40,Industrials
+P,0.5142,0.0076,1.0069,0.5292,True,41,Information Technology
+DVN,0.2731,0.0982,0.1658,0.5291,False,42,Energy
+TXN,0.7290,,,0.5047,False,43,Information Technology
+ORLY,-0.0204,0.0353,1.5851,0.5044,False,44,Consumer Discretionary
+EBAY,0.4296,0.0418,0.6159,0.5004,False,45,Consumer Discretionary
+TGT,0.7207,,,0.4973,True,46,Consumer Staples
+AAPL,0.2847,0.0257,1.1162,0.4954,True,47,Information Technology
+RL,0.0545,0.0444,1.2865,0.4939,True,48,Consumer Discretionary
+LOW,-0.0589,0.0511,1.3898,0.4850,True,49,Consumer Discretionary
+CNC,0.7447,0.0473,-0.1250,0.4749,True,50,Health Care
+LULU,-0.4846,0.1254,1.0993,0.4663,False,51,Consumer Discretionary
+ADBE,-0.3180,0.0833,1.3696,0.4594,False,52,Information Technology
+WDC,0.6784,,,0.4592,False,53,Information Technology
+COP,0.5220,0.0694,-0.0614,0.4531,True,54,Energy
+AMAT,0.4344,0.0404,0.5223,0.4519,False,55,Information Technology
+OKTA,1.0278,0.0074,-0.1537,0.4480,True,56,Information Technology
+HUM,0.6982,0.0243,0.2368,0.4476,True,57,Health Care
+MSCI,0.2115,0.0284,1.1150,0.4473,True,58,Financials
+TRGP,0.6536,,,0.4370,True,59,Energy
+CVX,0.5070,0.0641,0.0083,0.4365,False,60,Energy
+ABNB,0.4548,0.0290,0.6153,0.4365,True,61,Consumer Discretionary
+IDXX,0.0000,0.0205,1.6122,0.4362,True,62,Health Care
+PM,0.3407,0.0363,0.7279,0.4356,True,63,Consumer Staples
+CMCSA,0.0387,0.1256,0.0131,0.4314,True,64,Communication Services
+ILMN,0.5349,0.0270,0.4550,0.4203,True,65,Health Care
+EIX,0.0901,0.1483,-0.4604,0.4094,False,66,Utilities
+OXY,0.4505,0.0825,-0.2181,0.4039,False,67,Energy
+BMY,0.2641,0.0697,0.3164,0.3999,False,68,Health Care
+EXPE,-0.0538,0.0670,0.9526,0.3928,False,69,Consumer Discretionary
+MRVL,0.8598,0.0219,-0.1648,0.3893,False,70,Information Technology
+TWLO,0.5890,,,0.3789,False,71,Information Technology
+WST,0.5610,,,0.3537,True,72,Health Care
+APP,-0.3900,0.0382,2.0902,0.3515,True,73,Communication Services
+CRWD,0.7957,0.0005,0.1728,0.3451,True,74,Information Technology
+AMGN,0.4956,0.0358,0.2295,0.3393,True,75,Health Care
+SWK,0.5428,,,0.3373,True,76,Industrials
+KLAC,0.2805,0.0286,0.7408,0.3356,False,77,Information Technology
+RVTY,0.5402,,,0.3350,True,78,Health Care
+AZO,-0.0540,0.0505,1.0510,0.3275,False,79,Consumer Discretionary
+DLTR,0.0632,0.0550,0.7530,0.3241,True,80,Consumer Staples
+ANET,0.5814,0.0193,0.2624,0.3203,True,81,Information Technology
+LYB,0.4998,0.0779,-0.4333,0.3165,False,82,Materials
+XOM,0.4645,0.0597,-0.1176,0.3102,False,83,Energy
+MPWR,0.4790,0.0141,0.5042,0.3064,False,84,Information Technology
+NUE,0.5425,0.0595,-0.2753,0.3053,True,85,Materials
+ELV,0.2142,0.0615,0.3257,0.3038,False,86,Health Care
+EG,0.3290,0.1149,-0.6735,0.3003,True,87,Financials
+FDX,0.4387,0.0600,-0.1103,0.2923,False,88,Industrials
+CVS,0.1596,0.1033,-0.2007,0.2907,False,89,Health Care
+GRMN,0.3749,0.0363,0.3485,0.2895,True,90,Consumer Discretionary
+AMZN,0.1789,0.0477,0.5350,0.2769,True,91,Consumer Discretionary
+KEYS,0.4256,0.0296,0.3103,0.2725,False,92,Information Technology
+GWW,0.4676,,,0.2697,True,93,Industrials
+GDDY,-0.0856,0.0724,0.6721,0.2694,True,94,Information Technology
+DXCM,0.2445,0.0333,0.5944,0.2669,True,95,Health Care
+FICO,-0.6096,0.0546,3.0000,0.2648,False,96,Information Technology
+CASY,0.3229,0.0288,0.5021,0.2641,True,97,Consumer Staples
+MSI,0.4734,0.0225,0.2882,0.2569,True,98,Information Technology
+ITW,0.1428,0.0397,0.6751,0.2562,False,99,Industrials
+FIX,0.1520,0.0409,0.6394,0.2559,False,100,Industrials
+CBOE,0.4947,0.0361,0.0431,0.2536,True,101,Financials
+NEM,0.1603,0.0774,0.0712,0.2436,False,102,Materials
+CTAS,0.2184,0.0227,0.7309,0.2357,True,103,Industrials
+TRV,0.4293,,,0.2352,True,104,Financials
+BEN,0.6099,0.0587,-0.5489,0.2330,False,105,Financials
+ACGL,0.1671,0.1163,-0.5314,0.2304,True,106,Financials
+MNST,0.2562,0.0251,0.6001,0.2245,False,107,Consumer Staples
+QCOM,-0.0175,0.0810,0.3075,0.2185,False,108,Information Technology
+GOOGL,-0.0419,0.0678,0.5436,0.2175,False,109,Communication Services
+PEP,-0.0052,0.0578,0.6090,0.2137,False,110,Consumer Staples
+GOOG,-0.0561,0.0687,0.5436,0.2112,False,111,Communication Services
+KO,0.4347,0.0349,0.0825,0.2100,True,112,Consumer Staples
+HD,-0.0094,0.0413,0.8397,0.2070,True,113,Consumer Discretionary
+ABBV,0.3606,0.0200,0.4316,0.2059,True,114,Health Care
+WAB,0.3945,,,0.2040,True,115,Industrials
+STT,0.3908,,,0.2007,False,116,Financials
+RF,0.0766,0.0974,-0.1562,0.1970,False,117,Financials
+URI,0.3850,,,0.1955,True,118,Industrials
+EXE,-0.1960,0.1393,-0.2410,0.1942,False,119,Energy
+WSM,0.3727,,,0.1844,False,120,Consumer Discretionary
+SWKS,0.3709,,,0.1828,True,121,Information Technology
+EXPD,0.2902,0.0383,0.2541,0.1825,True,122,Industrials
+LVS,-0.3649,0.0655,1.1099,0.1760,False,123,Consumer Discretionary
+MRNA,6.5821,-0.0274,-1.1527,0.1739,True,124,Health Care
+SJM,0.3582,,,0.1713,True,125,Consumer Staples
+OTIS,-0.1008,0.0547,0.7451,0.1704,False,126,Industrials
+VEEV,0.3506,,,0.1645,True,127,Health Care
+STLD,0.3484,,,0.1626,False,128,Materials
+CCL,0.0808,0.0800,0.0065,0.1593,True,129,Consumer Discretionary
+HST,0.4993,0.0518,-0.4157,0.1493,True,130,Real Estate
+SLB,0.3313,,,0.1472,False,131,Energy
+HON,0.1136,0.0871,-0.1892,0.1451,False,132,Industrials
+WELL,0.3278,,,0.1441,True,133,Real Estate
+PPG,0.2129,0.0580,0.0301,0.1411,True,134,Materials
+META,-0.0006,0.0444,0.6372,0.1409,True,135,Communication Services
+SPG,0.3229,,,0.1397,True,136,Real Estate
+ALLE,0.2074,0.0427,0.2488,0.1357,True,137,Industrials
+EME,0.0595,0.0533,0.3713,0.1311,False,138,Industrials
+HIG,0.0298,0.1109,-0.4065,0.1290,False,139,Financials
+KMB,0.1018,0.0479,0.3561,0.1254,True,140,Consumer Staples
+VRSN,0.3056,,,0.1240,True,141,Information Technology
+DG,0.0263,0.0563,0.3726,0.1220,True,142,Consumer Staples
+DGX,0.4459,0.0370,-0.1576,0.1217,True,143,Health Care
+MRK,0.5164,0.0070,0.1303,0.1175,True,144,Health Care
+REGN,0.2939,,,0.1136,True,145,Health Care
+TER,0.2921,,,0.1119,False,146,Information Technology
+CIEN,0.2843,0.0179,0.3962,0.1065,False,147,Information Technology
+CDW,0.2031,0.0465,0.1336,0.1036,True,148,Information Technology
+ADSK,-0.1116,0.0367,0.8817,0.1033,False,149,Information Technology
+ROST,0.2800,,,0.1011,False,150,Consumer Discretionary
+UNP,0.2795,,,0.1006,True,151,Industrials
+SBUX,0.2773,,,0.0986,True,152,Consumer Discretionary
+INCY,0.2679,0.0168,0.4262,0.0982,True,153,Health Care
+OKE,0.2801,0.0688,-0.3572,0.0937,False,154,Energy
+JNJ,0.3723,0.0246,0.0997,0.0924,True,155,Health Care
+CRL,0.7509,0.0027,-0.3223,0.0882,True,156,Health Care
+AOS,-0.0438,0.0549,0.4490,0.0852,True,157,Industrials
+CPAY,0.4623,0.0393,-0.3072,0.0826,True,158,Financials
+AIZ,0.4197,0.0675,-0.6315,0.0820,True,159,Financials
+COST,0.2581,0.0193,0.3716,0.0810,True,160,Consumer Staples
+NDSN,0.3964,0.0301,-0.0567,0.0782,True,161,Industrials
+CHD,0.3519,0.0287,0.0481,0.0776,True,162,Consumer Staples
+VRT,0.2539,,,0.0776,False,163,Industrials
+PG,0.2232,0.0375,0.1664,0.0762,True,164,Consumer Staples
+RDDT,-0.5620,0.0507,1.4882,0.0757,False,165,Communication Services
+FIS,-0.5458,0.2656,-0.3937,0.0752,False,166,Financials
+DRI,0.2947,0.0430,-0.0650,0.0695,True,167,Consumer Discretionary
+ADM,0.2398,0.0791,-0.4826,0.0682,False,168,Consumer Staples
+GL,0.1620,0.0965,-0.5845,0.0676,False,169,Financials
+TDY,0.2422,,,0.0671,True,170,Information Technology
+GEN,0.1153,0.0625,-0.0085,0.0656,True,171,Information Technology
+CMG,-0.0238,0.0280,0.7446,0.0604,True,172,Consumer Discretionary
+V,0.2337,,,0.0594,True,173,Financials
+ALGN,0.0175,0.0439,0.4231,0.0543,False,174,Health Care
+TMO,0.2279,,,0.0542,True,175,Health Care
+CINF,0.1692,0.0910,-0.5487,0.0538,True,176,Financials
+CPT,-0.0091,0.1089,-0.4663,0.0526,False,177,Real Estate
+NXPI,0.1771,0.0498,0.0164,0.0477,False,178,Information Technology
+APH,0.2191,0.0303,0.2169,0.0475,False,179,Information Technology
+UNH,0.2155,,,0.0431,False,180,Health Care
+CSCO,0.2521,0.0321,0.1170,0.0430,True,181,Information Technology
+HAL,0.1966,0.0761,-0.4203,0.0381,False,182,Energy
+PFG,0.2938,0.0828,-0.7056,0.0377,False,183,Financials
+VZ,0.2092,,,0.0374,True,184,Communication Services
+CI,0.0995,0.0841,-0.3514,0.0369,False,185,Health Care
+DDOG,0.2614,0.0038,0.4938,0.0367,False,186,Information Technology
+NTRS,0.3061,0.0754,-0.6244,0.0366,False,187,Financials
+LH,0.4128,0.0318,-0.2017,0.0363,True,188,Health Care
+ZBRA,0.2072,,,0.0356,True,189,Information Technology
+VLTO,0.2047,,,0.0334,True,190,Industrials
+ADI,0.4375,0.0301,-0.2328,0.0329,False,191,Information Technology
+HSIC,0.1263,0.0425,0.1864,0.0318,True,192,Health Care
+DAL,0.2487,0.0645,-0.3675,0.0313,True,193,Industrials
+RSG,0.1984,,,0.0277,True,194,Industrials
+FOX,-0.0212,0.0737,0.0058,0.0253,True,195,Communication Services
+WAT,0.1944,,,0.0241,True,196,Health Care
+PLTR,-0.0849,0.0082,1.0671,0.0228,True,197,Information Technology
+FFIV,0.1769,0.0303,0.2428,0.0222,True,198,Information Technology
+VRTX,0.1915,,,0.0215,True,199,Health Care
+USB,0.1856,,,0.0162,False,200,Financials
+PTC,0.1136,0.0456,0.1315,0.0156,True,201,Information Technology
+SW,0.1849,,,0.0156,False,202,Materials
+LMT,0.2636,0.0456,-0.1576,0.0155,True,203,Industrials
+CSX,0.4048,0.0378,-0.3185,0.0153,True,204,Industrials
+GEV,0.1986,0.0515,-0.1213,0.0140,False,205,Industrials
+RCL,0.1825,,,0.0134,True,206,Consumer Discretionary
+WMB,0.1820,,,0.0129,False,207,Energy
+PGR,0.0693,0.0866,-0.3826,0.0118,True,208,Financials
+AMP,0.0662,0.0897,-0.4310,0.0076,False,209,Financials
+MET,0.2834,0.0778,-0.6806,0.0064,False,210,Financials
+EL,0.0847,0.0089,0.6932,0.0048,True,211,Consumer Staples
+Q,0.5021,0.0242,-0.3346,0.0038,False,212,Information Technology
+WEC,0.1709,,,0.0030,True,213,Utilities
+MCO,0.0514,0.0326,0.4111,0.0026,False,214,Financials
+VTR,0.1702,,,0.0023,True,215,Real Estate
+ODFL,0.0990,0.0316,0.3314,0.0017,False,216,Industrials
+UPS,0.1666,,,-0.0009,True,217,Industrials
+PANW,0.6810,0.0013,-0.3648,-0.0039,True,218,Information Technology
+MDLZ,0.2943,0.0473,-0.2854,-0.0048,True,219,Consumer Staples
+PYPL,-0.0301,0.0918,-0.3019,-0.0051,True,220,Financials
+EW,0.2897,0.0161,0.1700,-0.0065,True,221,Health Care
+A,0.2548,0.0278,0.0639,-0.0084,True,222,Health Care
+STZ,0.0167,0.0765,-0.1792,-0.0085,True,223,Consumer Staples
+FDS,0.1533,0.0431,0.0293,-0.0129,True,224,Financials
+MKC,-0.2716,0.1135,-0.1721,-0.0157,False,225,Consumer Staples
+IEX,0.3463,0.0310,-0.1768,-0.0171,True,226,Industrials
+WRB,0.1481,,,-0.0175,True,227,Financials
+WM,0.1453,,,-0.0200,True,228,Industrials
+CB,0.2292,0.0755,-0.6005,-0.0205,True,229,Financials
+NCLH,-0.1390,0.0997,-0.2438,-0.0223,True,230,Consumer Discretionary
+ZBH,0.1389,,,-0.0258,True,231,Health Care
+PHM,0.0132,0.0760,-0.2080,-0.0282,False,232,Consumer Discretionary
+HSY,-0.0202,0.0485,0.2518,-0.0285,False,233,Consumer Staples
+SO,0.1356,,,-0.0287,True,234,Utilities
+CTSH,-0.2318,0.0852,0.1301,-0.0288,True,235,Information Technology
+FOXA,-0.0287,0.0662,0.0058,-0.0324,True,236,Communication Services
+PNC,0.1394,0.0896,-0.6656,-0.0369,False,237,Financials
+RTX,0.1236,,,-0.0396,True,238,Industrials
+MTB,0.1071,0.0938,-0.6719,-0.0406,False,239,Financials
+COR,0.0458,0.0501,0.0704,-0.0430,True,240,Health Care
+XEL,0.1197,,,-0.0431,False,241,Utilities
+BNY,0.3341,0.0614,-0.6518,-0.0452,False,242,Financials
+AVY,0.0475,0.0500,0.0574,-0.0487,True,243,Materials
+LUV,0.1111,,,-0.0508,False,244,Industrials
+WMT,0.1046,,,-0.0566,True,245,Consumer Staples
+MSFT,0.1017,0.0402,0.0749,-0.0577,False,246,Information Technology
+VMRK,0.1024,,,-0.0586,True,247,Real Estate
+MAR,0.4250,0.0232,-0.3056,-0.0587,True,248,Consumer Discretionary
+BIIB,0.4555,0.0077,-0.1454,-0.0609,True,249,Health Care
+ULTA,0.0982,,,-0.0624,True,250,Consumer Discretionary
+FCX,0.2620,0.0453,-0.3213,-0.0643,False,251,Materials
+KEY,0.0695,0.0955,-0.6781,-0.0660,False,252,Financials
+TROW,0.0930,,,-0.0670,False,253,Financials
+C,0.1321,0.0890,-0.7088,-0.0676,False,254,Financials
+RJF,0.0438,0.0747,-0.3361,-0.0695,False,255,Financials
+PAYX,0.0467,0.0434,0.1047,-0.0714,True,256,Industrials
+ROP,0.0869,,,-0.0725,True,257,Information Technology
+PRU,0.0978,0.0934,-0.7193,-0.0736,False,258,Financials
+PWR,0.3752,0.0178,-0.1644,-0.0741,False,259,Industrials
+TPR,0.0847,,,-0.0745,False,260,Consumer Discretionary
+CFG,0.1501,0.0846,-0.6959,-0.0753,False,261,Financials
+PODD,-0.4843,0.0456,1.0885,-0.0753,False,262,Health Care
+YUM,0.0836,,,-0.0755,True,263,Consumer Discretionary
+ED,0.2712,0.0519,-0.4608,-0.0762,True,264,Utilities
+DIS,0.0815,,,-0.0774,True,265,Communication Services
+MMM,0.1074,0.0350,0.0936,-0.0784,True,266,Industrials
+LII,-0.2958,0.0611,0.4899,-0.0807,False,267,Industrials
+BF-B,0.0230,0.0530,-0.0101,-0.0817,True,268,Consumer Staples
+TT,0.0761,,,-0.0823,False,269,Industrials
+EQT,-0.0383,0.0840,-0.3405,-0.0825,False,270,Energy
+CDNS,-0.0006,0.0164,0.5615,-0.0827,False,271,Information Technology
+SHW,0.0745,,,-0.0837,True,272,Materials
+SOLV,0.0735,,,-0.0846,True,273,Health Care
+JBHT,0.1809,0.0305,0.0014,-0.0859,False,274,Industrials
+SNA,0.0712,,,-0.0866,False,275,Industrials
+JCI,0.2246,0.0345,-0.1489,-0.0900,False,276,Industrials
+UDR,0.0674,,,-0.0900,True,277,Real Estate
+SYY,0.0672,,,-0.0903,False,278,Consumer Staples
+FSLR,-0.3274,0.1175,-0.2891,-0.0933,False,279,Information Technology
+STE,0.0588,,,-0.0978,True,280,Health Care
+HLT,0.3332,0.0198,-0.1628,-0.0979,True,281,Consumer Discretionary
+ACN,-0.0510,0.0538,0.0824,-0.0997,True,282,Information Technology
+ADP,0.1908,0.0352,-0.1192,-0.1017,True,283,Industrials
+T,-0.0546,0.0813,-0.3186,-0.1055,False,284,Communication Services
+JKHY,-0.0412,0.0448,0.1807,-0.1055,False,285,Financials
+MCK,0.3592,0.0358,-0.4625,-0.1068,True,286,Health Care
+TPL,0.0487,,,-0.1069,False,287,Energy
+BDX,0.4074,0.0230,-0.3807,-0.1109,True,288,Health Care
+TFC,0.0434,,,-0.1116,False,289,Financials
+ECL,0.1861,0.0237,0.0313,-0.1128,True,290,Materials
+CAH,0.4318,0.0287,-0.5151,-0.1135,True,291,Health Care
+FTV,0.2406,0.0313,-0.1849,-0.1141,True,292,Industrials
+GILD,0.4305,-0.0182,0.1622,-0.1142,True,293,Health Care
+NWSA,0.0364,0.0414,0.0611,-0.1147,False,294,Communication Services
+WTW,0.0392,,,-0.1154,True,295,Financials
+GNRC,0.1867,0.0238,0.0137,-0.1197,False,296,Industrials
+DE,0.4052,0.0275,-0.4629,-0.1211,False,297,Industrials
+EMR,0.2358,0.0296,-0.1721,-0.1237,True,298,Industrials
+KDP,0.2707,0.0318,-0.2781,-0.1269,True,299,Consumer Staples
+PKG,0.2551,0.0330,-0.2697,-0.1287,True,300,Materials
+XYZ,0.3063,0.0098,-0.0332,-0.1289,False,301,Financials
+GLW,0.3016,0.0242,-0.2333,-0.1290,False,302,Information Technology
+LIN,0.2763,0.0291,-0.2562,-0.1297,False,303,Materials
+UAL,0.0231,,,-0.1299,True,304,Industrials
+KMI,0.2392,0.0490,-0.4717,-0.1299,False,305,Energy
+BRK-B,0.1870,0.0620,-0.5669,-0.1337,True,306,Financials
+PNW,0.2637,0.0524,-0.5788,-0.1346,False,307,Utilities
+MGM,-0.1045,0.0792,-0.2576,-0.1358,False,308,Consumer Discretionary
+ON,0.2929,0.0275,-0.2781,-0.1359,False,309,Information Technology
+NFLX,-0.3471,0.0587,0.5036,-0.1366,False,310,Communication Services
+SBAC,0.0143,,,-0.1378,False,311,Real Estate
+REG,0.1695,0.0370,-0.1881,-0.1408,False,312,Real Estate
+TSN,0.0074,,,-0.1440,True,313,Consumer Staples
+SPGI,0.0060,,,-0.1453,True,314,Financials
+SNPS,0.0050,,,-0.1462,True,315,Information Technology
+BKR,0.0716,0.0604,-0.3488,-0.1463,False,316,Energy
+FANG,0.2083,0.0415,-0.3420,-0.1473,False,317,Energy
+EVRG,0.2335,0.0515,-0.5347,-0.1474,False,318,Utilities
+ROK,0.0029,,,-0.1481,False,319,Industrials
+GS,0.0473,0.0863,-0.6791,-0.1485,False,320,Financials
+HWM,0.1160,0.0223,0.1111,-0.1485,False,321,Industrials
+BG,0.1148,0.0658,-0.5207,-0.1512,False,322,Consumer Staples
+JPM,0.1078,0.0757,-0.6499,-0.1514,False,323,Financials
+MDT,0.0641,0.0434,-0.1043,-0.1532,True,324,Health Care
+MRSH,0.1403,0.0388,-0.1842,-0.1535,True,325,Financials
+NVR,-0.2213,0.0650,0.1306,-0.1554,False,326,Consumer Discretionary
+CAT,0.0124,0.0452,-0.0425,-0.1590,False,327,Industrials
+AVGO,-0.0287,0.0251,0.3209,-0.1616,False,328,Information Technology
+MS,0.0928,0.0748,-0.6349,-0.1638,False,329,Financials
+DHI,-0.0582,0.0697,-0.2719,-0.1645,False,330,Consumer Discretionary
+GEHC,-0.0092,0.0562,-0.1715,-0.1646,True,331,Health Care
+NKE,-0.4221,0.0605,0.5600,-0.1655,False,332,Consumer Discretionary
+J,0.1754,0.0232,-0.0537,-0.1657,True,333,Industrials
+EQIX,0.4259,0.0168,-0.4496,-0.1685,False,334,Real Estate
+KIM,0.3109,0.0423,-0.6006,-0.1705,True,335,Real Estate
+PSA,0.2596,0.0281,-0.2996,-0.1715,True,336,Real Estate
+IRM,0.4106,0.0145,-0.3968,-0.1725,False,337,Real Estate
+DOV,0.0622,0.0415,-0.1204,-0.1753,False,338,Industrials
+VRSK,-0.0333,,,-0.1806,True,339,Industrials
+JBL,0.1442,0.0412,-0.2905,-0.1828,False,340,Information Technology
+AEE,0.2048,0.0507,-0.5450,-0.1835,False,341,Utilities
+TXT,-0.0397,,,-0.1864,False,342,Industrials
+RMD,-0.0401,,,-0.1867,True,343,Health Care
+BALL,0.2987,0.0301,-0.4389,-0.1879,True,344,Materials
+PH,0.0889,0.0307,-0.0459,-0.1893,False,345,Industrials
+CMI,-0.1044,0.0556,-0.0380,-0.1919,False,346,Industrials
+TKO,-0.0475,,,-0.1934,True,347,Communication Services
+FE,0.1048,0.0443,-0.2820,-0.1936,False,348,Utilities
+IQV,0.1928,0.0312,-0.2655,-0.1953,True,349,Health Care
+TEL,-0.0498,,,-0.1955,False,350,Information Technology
+VMC,-0.0513,,,-0.1968,True,351,Materials
+WFC,-0.0515,,,-0.1969,False,352,Financials
+AME,0.2056,0.0309,-0.2949,-0.1991,False,353,Industrials
+TTWO,-0.0565,,,-0.2015,False,354,Communication Services
+FITB,0.1696,0.0603,-0.6565,-0.2026,False,355,Financials
+PCG,-0.1146,0.0944,-0.6033,-0.2038,False,356,Utilities
+TDG,-0.0598,,,-0.2044,True,357,Industrials
+VICI,-0.0662,,,-0.2102,False,358,Real Estate
+AFL,0.1777,0.0549,-0.6109,-0.2106,False,359,Financials
+ETN,0.0754,0.0305,-0.0666,-0.2126,False,360,Industrials
+TYL,-0.0693,,,-0.2130,True,361,Information Technology
+AMCR,0.1121,0.0530,-0.4672,-0.2150,False,362,Materials
+FISV,-0.0723,,,-0.2157,False,363,Financials
+L,0.0746,0.0664,-0.5995,-0.2202,False,364,Financials
+DUK,0.1593,0.0522,-0.5595,-0.2211,True,365,Utilities
+HUBB,-0.0160,0.0390,-0.0334,-0.2220,False,366,Industrials
+NEE,0.0652,0.0650,-0.5665,-0.2228,False,367,Utilities
+LYV,0.2467,-0.0006,0.0288,-0.2230,True,368,Communication Services
+PFE,0.1924,0.0244,-0.2276,-0.2236,True,369,Health Care
+NDAQ,0.1710,0.0315,-0.2919,-0.2246,True,370,Financials
+ETR,0.2329,0.0407,-0.5464,-0.2260,False,371,Utilities
+BAC,-0.0599,0.0900,-0.6983,-0.2285,False,372,Financials
+WY,-0.0866,,,-0.2285,False,373,Real Estate
+AEP,0.1667,0.0485,-0.5413,-0.2309,False,374,Utilities
+AIG,0.0000,0.0773,-0.6398,-0.2328,False,375,Financials
+FRT,0.1825,0.0446,-0.5209,-0.2333,False,376,Real Estate
+AON,-0.0366,0.0544,-0.2482,-0.2374,False,377,Financials
+GD,0.0964,0.0451,-0.3750,-0.2394,True,378,Industrials
+ES,0.1018,0.0532,-0.5087,-0.2425,True,379,Utilities
+NOC,-0.0221,0.0552,-0.3032,-0.2444,True,380,Industrials
+LNT,0.1591,0.0495,-0.5731,-0.2456,False,381,Utilities
+INTU,-0.4835,0.0621,0.4775,-0.2486,False,382,Information Technology
+HBAN,-0.0781,0.0877,-0.6785,-0.2515,False,383,Financials
+TMUS,-0.1152,,,-0.2542,False,384,Communication Services
+SYK,-0.1158,,,-0.2548,False,385,Health Care
+EXC,0.0910,0.0558,-0.5562,-0.2568,False,386,Utilities
+LDOS,-0.3041,0.0793,-0.1381,-0.2586,True,387,Industrials
+WDAY,-0.1249,,,-0.2630,True,388,Information Technology
+UHS,-0.1251,,,-0.2631,True,389,Health Care
+SYF,-0.1275,,,-0.2653,False,390,Financials
+COF,-0.1703,0.0926,-0.6035,-0.2660,False,391,Financials
+TJX,-0.1284,,,-0.2661,False,392,Consumer Discretionary
+BR,-0.1479,0.0483,-0.0129,-0.2682,True,393,Industrials
+D,0.1759,0.0447,-0.5953,-0.2734,False,394,Utilities
+IBKR,0.2788,0.0351,-0.6583,-0.2745,False,395,Financials
+TSLA,-0.1498,,,-0.2853,False,396,Consumer Discretionary
+NI,0.1419,0.0436,-0.5411,-0.2858,False,397,Utilities
+MCD,-0.1245,0.0445,-0.0436,-0.2873,True,398,Consumer Discretionary
+AMT,0.1037,0.0376,-0.3853,-0.2881,True,399,Real Estate
+CHRW,-0.1345,0.0379,0.0691,-0.2883,False,400,Industrials
+IR,0.0414,0.0400,-0.3022,-0.2890,True,401,Industrials
+CVNA,-0.2059,0.0268,0.3629,-0.2896,True,402,Consumer Discretionary
+DTE,0.1135,0.0480,-0.5579,-0.2896,False,403,Utilities
+COHR,0.2232,0.0202,-0.3726,-0.2916,False,404,Information Technology
+DOC,0.2834,0.0268,-0.5913,-0.2950,True,405,Real Estate
+HII,-0.0519,0.0606,-0.4320,-0.2951,False,406,Industrials
+CRM,-0.1622,,,-0.2965,False,407,Information Technology
+FLEX,0.0898,0.0397,-0.4129,-0.2991,False,408,Information Technology
+SMCI,-0.1689,,,-0.3025,False,409,Information Technology
+EXR,0.2343,0.0306,-0.5665,-0.3025,True,410,Real Estate
+NSC,0.1227,0.0362,-0.4399,-0.3058,True,411,Industrials
+BX,-0.1722,0.0373,0.1068,-0.3081,False,412,Financials
+GM,0.0702,0.0544,-0.6066,-0.3087,True,413,Consumer Discretionary
+PPL,0.0747,0.0494,-0.5516,-0.3125,False,414,Utilities
+GPC,-0.0361,0.0021,0.3412,-0.3135,True,415,Consumer Discretionary
+UBER,-0.1812,,,-0.3136,False,416,Industrials
+AWK,0.1678,0.0367,-0.5509,-0.3138,True,417,Utilities
+ATO,0.0653,0.0498,-0.5429,-0.3143,False,418,Utilities
+CNP,0.1071,0.0415,-0.5278,-0.3249,False,419,Utilities
+SCHW,-0.0250,0.0641,-0.6127,-0.3313,False,420,Financials
+DD,0.2680,0.0184,-0.5194,-0.3321,True,421,Industrials
+CME,0.2020,0.0378,-0.6766,-0.3341,True,422,Financials
+IBM,-0.1789,0.0437,-0.0301,-0.3352,True,423,Information Technology
+BLK,0.1413,0.0387,-0.5760,-0.3356,True,424,Financials
+GE,0.1127,0.0263,-0.3439,-0.3365,True,425,Industrials
+VST,-0.2135,,,-0.3426,False,426,Utilities
+ICE,0.1083,0.0412,-0.5699,-0.3455,True,427,Financials
+EFX,-0.1404,0.0333,0.0053,-0.3540,False,428,Industrials
+AXP,-0.1525,0.0573,-0.3190,-0.3550,False,429,Financials
+IFF,0.3115,0.0042,-0.4559,-0.3585,True,430,Materials
+APD,0.3372,0.0076,-0.5578,-0.3603,False,431,Materials
+CRH,-0.2516,0.0573,-0.1627,-0.3711,False,432,Materials
+CPRT,-0.1769,0.0522,-0.2441,-0.3760,True,433,Industrials
+ABT,-0.1135,0.0252,0.0126,-0.3812,True,434,Health Care
+INVH,0.0654,0.0414,-0.5824,-0.3888,False,435,Real Estate
+RKT,-0.2672,,,-0.3909,True,436,Financials
+ISRG,-0.1821,0.0192,0.1913,-0.3998,False,437,Health Care
+ZTS,-0.2777,,,-0.4003,False,438,Health Care
+DHR,0.0372,0.0259,-0.3329,-0.4021,True,439,Health Care
+APTV,-0.5081,0.0998,-0.3546,-0.4051,False,440,Consumer Discretionary
+TSCO,-0.2849,,,-0.4068,False,441,Consumer Discretionary
+PCAR,-0.0204,0.0470,-0.5383,-0.4080,False,442,Industrials
+ORCL,-0.3313,0.0673,-0.2384,-0.4108,False,443,Information Technology
+LHX,-0.0391,0.0406,-0.4209,-0.4125,False,444,Industrials
+DASH,-0.2461,0.0133,0.3674,-0.4145,False,445,Consumer Discretionary
+AKAM,-0.0056,0.0239,-0.2495,-0.4148,False,446,Information Technology
+CBRE,-0.1658,0.0336,-0.0853,-0.4170,False,447,Real Estate
+CMS,0.0398,0.0396,-0.5707,-0.4185,False,448,Utilities
+XYL,-0.3054,,,-0.4252,False,449,Industrials
+TRMB,-0.3068,,,-0.4265,False,450,Information Technology
+WYNN,-0.3071,,,-0.4268,False,451,Consumer Discretionary
+COO,-0.2367,0.0499,-0.2145,-0.4318,False,452,Health Care
+MCHP,-0.0662,0.0227,-0.1610,-0.4364,False,453,Information Technology
+PEG,-0.0131,0.0466,-0.6113,-0.4379,False,454,Utilities
+BXP,-0.0651,0.0527,-0.6116,-0.4436,True,455,Real Estate
+LEN,-0.2839,0.0687,-0.4246,-0.4459,False,456,Consumer Discretionary
+NRG,-0.3896,0.0589,-0.0916,-0.4510,False,457,Utilities
+AJG,0.1180,0.0226,-0.5479,-0.4518,True,458,Financials
+DLR,0.2051,0.0142,-0.6022,-0.4553,False,459,Real Estate
+ROL,-0.3418,,,-0.4580,False,460,Industrials
+CEG,-0.2004,0.0518,-0.3770,-0.4619,False,461,Utilities
+HOOD,-0.3485,,,-0.4639,False,462,Financials
+HRL,-0.0305,0.0320,-0.4351,-0.4698,False,463,Consumer Staples
+CHTR,-0.3302,0.0611,-0.2949,-0.4778,True,464,Communication Services
+PLD,0.0194,0.0356,-0.6022,-0.4784,False,465,Real Estate
+ESS,0.1030,0.0197,-0.5379,-0.4805,True,466,Real Estate
+INTC,0.5779,-0.0425,-0.5654,-0.4842,False,467,Information Technology
+PNR,-0.3461,0.0524,-0.1823,-0.4984,False,468,Industrials
+BRO,-0.1098,0.0417,-0.5013,-0.5064,True,469,Financials
+O,0.0702,0.0245,-0.6084,-0.5105,False,470,Real Estate
+NOW,-0.4090,,,-0.5184,False,471,Information Technology
+OMC,0.1418,0.0105,-0.5642,-0.5193,True,472,Communication Services
+GPN,0.1312,0.0060,-0.4823,-0.5211,True,473,Financials
+BSX,-0.5211,0.0536,0.0545,-0.5371,False,474,Health Care
+MAA,-0.0635,0.0282,-0.5236,-0.5658,False,475,Real Estate
+BAX,0.3497,-0.0461,-0.3632,-0.6197,True,476,Health Care
+ALB,-0.2895,0.0521,-0.5479,-0.6200,False,477,Materials
+CCI,0.0500,0.0290,-0.9179,-0.6426,True,478,Real Estate
+DOW,0.4252,-0.0455,-0.6285,-0.6713,False,479,Materials
+MLM,-0.1790,0.0249,-0.5395,-0.6997,True,480,Materials
+ARES,-0.1934,0.0092,-0.3438,-0.7264,True,481,Financials
+BA,-0.1609,0.0587,-1.1303,-0.7313,False,482,Industrials
+LITE,0.8394,-0.1608,-1.0312,-0.7769,False,483,Information Technology
+IVZ,0.1349,-0.0240,-0.6153,-0.7813,False,484,Financials
+KKR,-0.2781,0.0366,-0.7173,-0.7928,False,485,Financials
+AXON,-0.4410,0.0082,-0.0896,-0.8376,False,486,Industrials
+CSGP,-0.5462,0.0130,-0.1243,-0.9160,False,487,Real Estate
+CARR,0.0400,-0.0411,-0.4885,-0.9226,False,488,Industrials
+APO,-0.1555,-0.0155,-0.7689,-1.0570,False,489,Financials
+GIS,-0.2142,-0.0495,-0.3369,-1.1372,False,490,Consumer Staples
+KHC,0.0802,-0.1156,-0.5928,-1.2550,True,491,Consumer Staples
+IP,-0.0738,-0.2091,-0.4170,-1.3114,False,492,Materials
+COIN,-0.5227,-0.0281,-0.4411,-1.3190,False,493,Financials
+ARE,-0.0036,-0.2147,-0.7025,-1.3814,False,494,Real Estate
+F,-0.0936,-0.1679,-0.7614,-1.4898,False,495,Consumer Discretionary
+MOS,-0.1408,-0.1756,-0.7565,-1.5301,False,496,Materials
