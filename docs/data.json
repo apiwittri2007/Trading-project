@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16 09:37 UTC",
+ "updated": "2026-12-17 01:54 UTC",
  "broker": "simulator",
- "last_run": "2026-12-15",
+ "last_run": "2026-12-16",
  "last_rebalance": "2026-12-02",
  "benchmark_symbol": "SPY",
  "config": {
@@ -155,17 +155,23 @@
    "equity": 96391.7,
    "benchmark": 92658.330842,
    "cash": 53308.86
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 96391.7,
+   "benchmark": 91481.221365,
+   "cash": 53308.86
   }
  ],
  "live_stats": {
   "total_return": -0.036083,
-  "cagr": -0.318537,
-  "volatility": 0.099329,
-  "sharpe": -4.186678,
+  "cagr": -0.311239,
+  "volatility": 0.097199,
+  "sharpe": -4.09241,
   "max_drawdown": -0.04305,
   "equity": 96391.7,
   "cash": 53308.86,
-  "benchmark_return": -0.073417
+  "benchmark_return": -0.085188
  },
  "positions": [
   {
@@ -555,18 +561,7 @@
    "order_id": "sim"
   }
  ],
- "ranking": [
-  {
-   "symbol": "HUBB",
-   "momentum": -0.016,
-   "value": 0.0414,
-   "quality": 0.0,
-   "score": 0.0,
-   "trend_ok": false,
-   "rank": 1,
-   "sector": "Industrials"
-  }
- ],
+ "ranking": [],
  "backtest": {
   "stats": {
    "total_return": 2.131395,
