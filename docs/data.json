@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22 02:51 UTC",
+ "updated": "2026-12-23 01:42 UTC",
  "broker": "simulator",
- "last_run": "2026-12-21",
+ "last_run": "2026-12-22",
  "last_rebalance": "2026-12-02",
  "benchmark_symbol": "SPY",
  "config": {
@@ -179,15 +179,21 @@
    "equity": 97499.54,
    "benchmark": 97182.103933,
    "cash": 68160.74
+  },
+  {
+   "date": "2026-12-22",
+   "equity": 95523.11,
+   "benchmark": 97182.103933,
+   "cash": 68160.74
   }
  ],
  "live_stats": {
-  "total_return": -0.025005,
-  "cagr": -0.201952,
-  "volatility": 0.097384,
-  "sharpe": -2.471898,
-  "max_drawdown": -0.04305,
-  "equity": 97499.54,
+  "total_return": -0.044769,
+  "cagr": -0.328549,
+  "volatility": 0.112255,
+  "sharpe": -3.750435,
+  "max_drawdown": -0.051673,
+  "equity": 95523.11,
   "cash": 68160.74,
   "benchmark_return": -0.028179
  },
@@ -573,308 +579,7 @@
    "order_id": "sim"
   }
  ],
- "ranking": [
-  {
-   "symbol": "SNDK",
-   "momentum": 2.441,
-   "value": 0.17,
-   "quality": 1.9034,
-   "score": 2.9162,
-   "trend_ok": false,
-   "rank": 1,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "MU",
-   "momentum": 1.781,
-   "value": 0.0932,
-   "quality": 0.8497,
-   "score": 1.9068,
-   "trend_ok": false,
-   "rank": 2,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "MPC",
-   "momentum": 1.2202,
-   "value": 0.1444,
-   "quality": 0.2303,
-   "score": 1.8693,
-   "trend_ok": true,
-   "rank": 3,
-   "sector": "Energy"
-  },
-  {
-   "symbol": "VLO",
-   "momentum": 1.121,
-   "value": 0.1319,
-   "quality": 0.5574,
-   "score": 1.8354,
-   "trend_ok": true,
-   "rank": 4,
-   "sector": "Energy"
-  },
-  {
-   "symbol": "APA",
-   "momentum": 0.9276,
-   "value": 0.1616,
-   "quality": 0.3045,
-   "score": 1.7274,
-   "trend_ok": true,
-   "rank": 5,
-   "sector": "Energy"
-  },
-  {
-   "symbol": "DELL",
-   "momentum": 1.569,
-   "value": 0.0752,
-   "quality": 0.349,
-   "score": 1.5536,
-   "trend_ok": false,
-   "rank": 6,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "PSX",
-   "momentum": 0.9288,
-   "value": 0.1302,
-   "quality": 0.1664,
-   "score": 1.4511,
-   "trend_ok": true,
-   "rank": 7,
-   "sector": "Energy"
-  },
-  {
-   "symbol": "STX",
-   "momentum": 0.7961,
-   "value": 0.0336,
-   "quality": 1.8576,
-   "score": 1.4417,
-   "trend_ok": false,
-   "rank": 8,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "WDC",
-   "momentum": 0.6976,
-   "value": 0.0812,
-   "quality": 1.0077,
-   "score": 1.2741,
-   "trend_ok": false,
-   "rank": 9,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "HPQ",
-   "momentum": 0.2321,
-   "value": 0.0917,
-   "quality": 1.4651,
-   "score": 1.0905,
-   "trend_ok": true,
-   "rank": 10,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "SN",
-   "momentum": 0.9016,
-   "value": 0.025,
-   "quality": 0.9661,
-   "score": 1.077,
-   "trend_ok": true,
-   "rank": 11,
-   "sector": "Consumer Discretionary"
-  },
-  {
-   "symbol": "TGT",
-   "momentum": 0.7495,
-   "value": 0.0663,
-   "quality": 0.5741,
-   "score": 1.0245,
-   "trend_ok": true,
-   "rank": 12,
-   "sector": "Consumer Staples"
-  },
-  {
-   "symbol": "ALL",
-   "momentum": 0.3207,
-   "value": 0.18,
-   "quality": -0.1789,
-   "score": 1.0166,
-   "trend_ok": true,
-   "rank": 13,
-   "sector": "Financials"
-  },
-  {
-   "symbol": "AMD",
-   "momentum": 1.4331,
-   "value": 0.0103,
-   "quality": 0.0282,
-   "score": 0.9636,
-   "trend_ok": true,
-   "rank": 14,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "BBY",
-   "momentum": 0.438,
-   "value": 0.0725,
-   "quality": 0.9805,
-   "score": 0.9425,
-   "trend_ok": true,
-   "rank": 15,
-   "sector": "Consumer Discretionary"
-  },
-  {
-   "symbol": "HAS",
-   "momentum": 0.4387,
-   "value": 0.0561,
-   "quality": 1.1934,
-   "score": 0.9302,
-   "trend_ok": true,
-   "rank": 16,
-   "sector": "Consumer Discretionary"
-  },
-  {
-   "symbol": "VRSN",
-   "momentum": 0.269,
-   "value": 0.0288,
-   "quality": 3.0,
-   "score": 0.9218,
-   "trend_ok": true,
-   "rank": 17,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "CL",
-   "momentum": 0.2763,
-   "value": 0.0269,
-   "quality": 1.9825,
-   "score": 0.9167,
-   "trend_ok": true,
-   "rank": 18,
-   "sector": "Consumer Staples"
-  },
-  {
-   "symbol": "EOG",
-   "momentum": 0.5032,
-   "value": 0.1154,
-   "quality": 0.1392,
-   "score": 0.9111,
-   "trend_ok": true,
-   "rank": 19,
-   "sector": "Energy"
-  },
-  {
-   "symbol": "CF",
-   "momentum": 0.5075,
-   "value": 0.1318,
-   "quality": -0.1233,
-   "score": 0.9056,
-   "trend_ok": false,
-   "rank": 20,
-   "sector": "Materials"
-  },
-  {
-   "symbol": "FTNT",
-   "momentum": 0.6484,
-   "value": 0.0179,
-   "quality": 1.2318,
-   "score": 0.8979,
-   "trend_ok": true,
-   "rank": 21,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "TPR",
-   "momentum": -0.0045,
-   "value": 0.0634,
-   "quality": 3.0,
-   "score": 0.8837,
-   "trend_ok": false,
-   "rank": 22,
-   "sector": "Consumer Discretionary"
-  },
-  {
-   "symbol": "HPE",
-   "momentum": 0.936,
-   "value": 0.0692,
-   "quality": -0.1903,
-   "score": 0.8784,
-   "trend_ok": true,
-   "rank": 23,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "GWW",
-   "momentum": 0.4073,
-   "value": 0.0327,
-   "quality": 1.456,
-   "score": 0.8601,
-   "trend_ok": true,
-   "rank": 24,
-   "sector": "Industrials"
-  },
-  {
-   "symbol": "OKTA",
-   "momentum": 1.2925,
-   "value": 0.0107,
-   "quality": -0.177,
-   "score": 0.8436,
-   "trend_ok": true,
-   "rank": 25,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "MTD",
-   "momentum": 0.2276,
-   "value": 0.0277,
-   "quality": 1.88,
-   "score": 0.8422,
-   "trend_ok": true,
-   "rank": 26,
-   "sector": "Health Care"
-  },
-  {
-   "symbol": "NTAP",
-   "momentum": 0.5638,
-   "value": 0.0454,
-   "quality": 0.8764,
-   "score": 0.8362,
-   "trend_ok": true,
-   "rank": 27,
-   "sector": "Information Technology"
-  },
-  {
-   "symbol": "MAS",
-   "momentum": 0.2937,
-   "value": 0.0595,
-   "quality": 1.2475,
-   "score": 0.8328,
-   "trend_ok": true,
-   "rank": 28,
-   "sector": "Industrials"
-  },
-  {
-   "symbol": "CLX",
-   "momentum": 0.1091,
-   "value": 0.0509,
-   "quality": 1.7508,
-   "score": 0.8215,
-   "trend_ok": true,
-   "rank": 29,
-   "sector": "Consumer Staples"
-  },
-  {
-   "symbol": "NVDA",
-   "momentum": -0.1597,
-   "value": 0.0728,
-   "quality": 1.8135,
-   "score": 0.7305,
-   "trend_ok": false,
-   "rank": 30,
-   "sector": "Information Technology"
-  }
- ],
+ "ranking": [],
  "backtest": {
   "stats": {
    "total_return": 2.131395,
