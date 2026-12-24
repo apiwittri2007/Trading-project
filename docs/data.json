@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 01:42 UTC",
+ "updated": "2026-12-24 01:48 UTC",
  "broker": "simulator",
- "last_run": "2026-12-22",
+ "last_run": "2026-12-23",
  "last_rebalance": "2026-12-02",
  "benchmark_symbol": "SPY",
  "config": {
@@ -185,17 +185,23 @@
    "equity": 95523.11,
    "benchmark": 97182.103933,
    "cash": 68160.74
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 95523.11,
+   "benchmark": 96812.766191,
+   "cash": 68160.74
   }
  ],
  "live_stats": {
   "total_return": -0.044769,
-  "cagr": -0.328549,
-  "volatility": 0.112255,
-  "sharpe": -3.750435,
+  "cagr": -0.3223,
+  "volatility": 0.11027,
+  "sharpe": -3.681574,
   "max_drawdown": -0.051673,
   "equity": 95523.11,
   "cash": 68160.74,
-  "benchmark_return": -0.028179
+  "benchmark_return": -0.031872
  },
  "positions": [
   {
