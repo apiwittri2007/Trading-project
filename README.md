@@ -33,7 +33,7 @@ trade log that records *why* each trade was made and *what would prove it wrong*
 
 **Daily record with pretend money.** It runs on the built-in simulator, not on Alpaca yet. The bot bought its first shares on 2 December 2026. By 24 December its $100,000 account was at $98,426 (-1.6%), while SPY rose about 0.2%. 9 of its 15 shares had been sold at the stop. That is far too short to judge. The account held only cash from 10 November to 1 December, because the first run got no prices and still used up that month's buying day.
 
-**Known error in the record.** On 15, 16, 22 and 23 December some prices were missing, and the account was valued at what the shares cost. The values on the days around them are correct.
+**Corrected error in the record.** On 15, 16, 22 and 23 December some prices were missing, and the account was valued at what the shares cost. Those four values were recalculated from the closing prices, and the bot now waits for complete prices.
 
 [Live dashboard](https://apiwittri2007.github.io/Trading-project/)
 

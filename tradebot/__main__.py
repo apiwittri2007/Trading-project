@@ -16,11 +16,12 @@ def cmd_run(cfg: dict) -> None:
     from .broker import make_broker
     from .data import download_prices, load_fundamentals, load_universe
     from .state import State
-    from .strategy import run_day
+    from .strategy import complete_days, run_day
 
     universe = load_universe(cfg["universe"]["source"])
     symbols = sorted(set(universe["symbol"]) | {cfg["benchmark"]})
     prices = download_prices(symbols, years=2)
+    prices = complete_days(prices)
     bench = prices["close"][cfg["benchmark"]].dropna()
     stock_prices = {k: v.drop(columns=[cfg["benchmark"]], errors="ignore") for k, v in prices.items()}
     fundamentals = load_fundamentals([s for s in universe["symbol"] if s in stock_prices["close"].columns])

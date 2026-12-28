@@ -112,3 +112,39 @@ def test_backtest_runs(synthetic, cfg):
     assert s["trades"] > 0 and np.isfinite(s["cagr"])
     assert -1 < s["max_drawdown"] <= 0
     assert res["equity"].iloc[0] == pytest.approx(cfg["starting_equity"], rel=0.01)
+
+
+def _run(prices, universe, cfg, broker, root):
+    return run_day(cfg=cfg, prices=prices, universe=universe, fundamentals=None,
+                   benchmark_close=400.0, broker=broker, state=State(root))
+
+
+def test_a_day_without_prices_is_not_recorded_at_cost(synthetic, cfg, tmp_path):
+    prices, universe = synthetic
+    cfg = {**cfg, "universe": {**cfg["universe"], "min_adv_usd": 1_000_000}}
+    broker = SimBroker(100_000, 5, path=tmp_path / "acct.json")
+    cut = {k: v.iloc[:-20] for k, v in prices.items()}
+    _run(cut, universe, cfg, broker, tmp_path)
+    later = {k: v.iloc[:-9].copy() for k, v in prices.items()}
+    for frame in later.values():
+        frame.iloc[-1] = np.nan  # Yahoo already lists today, but has no prices yet
+    fresh = SimBroker(100_000, 5, path=tmp_path / "acct.json")
+    got = _run(later, universe, cfg, fresh, tmp_path)
+    assert got["date"] == prices["close"].index[-11].strftime("%Y-%m-%d")  # the last day with prices
+    last = prices["close"].iloc[-11]
+    value = fresh.acct["cash"] + sum(p["qty"] * last[s] for s, p in fresh.acct["positions"].items())
+    assert abs(got["equity"] - value) < 0.01
+
+
+def test_one_missing_price_uses_the_last_known_price(synthetic, cfg, tmp_path):
+    prices, universe = synthetic
+    cfg = {**cfg, "universe": {**cfg["universe"], "min_adv_usd": 1_000_000}}
+    broker = SimBroker(100_000, 5, path=tmp_path / "acct.json")
+    _run({k: v.iloc[:-20] for k, v in prices.items()}, universe, cfg, broker, tmp_path)
+    held = next(iter(broker.acct["positions"]))
+    later = {k: v.iloc[:-19].copy() for k, v in prices.items()}
+    for frame in later.values():
+        frame.loc[frame.index[-1], held] = np.nan
+    fresh = SimBroker(100_000, 5, path=tmp_path / "acct.json")
+    _run(later, universe, cfg, fresh, tmp_path)
+    assert fresh.marks[held] == prices["close"][held].iloc[-21]

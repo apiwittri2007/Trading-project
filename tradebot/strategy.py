@@ -27,6 +27,17 @@ def liquidity_filter(close: pd.DataFrame, volume: pd.DataFrame, cfg: dict) -> pd
     return ok[ok].index
 
 
+def complete_days(prices: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
+    """Drop the newest days for which Yahoo has no prices yet (under half of the stocks)."""
+    enough = prices["close"].notna().mean(axis=1) >= 0.5
+    if not enough.any():
+        raise RuntimeError("no day has prices for at least half of the stocks")
+    last = enough[enough].index[-1]
+    if last != prices["close"].index[-1]:
+        log.warning("no prices yet after %s; using that day", last.date())
+    return {k: v.loc[:last] for k, v in prices.items()}
+
+
 def _trading_days_since(index: pd.DatetimeIndex, date: str) -> int:
     return int((index > pd.Timestamp(date)).sum())
 
@@ -50,6 +61,7 @@ def run_day(
     broker,
     state: State,
 ) -> dict:
+    prices = complete_days(prices)
     close, high, low, volume = (prices[k] for k in ("close", "high", "low", "volume"))
     today = close.index[-1]
     today_s = today.strftime("%Y-%m-%d")
@@ -59,7 +71,8 @@ def run_day(
     last_close = close.iloc[-1]
     atr_now = signals.atr(high, low, close, x["atr_period"])
     adv = signals.avg_dollar_volume(close, volume)
-    broker.mark(last_close.dropna().to_dict())
+    # A held share without a price today keeps its last known price, not what it cost.
+    broker.mark(close.ffill(limit=5).iloc[-1].dropna().to_dict())
 
     # ---- Steps 1-2: filter and rank -------------------------------------
     eligible = liquidity_filter(close, volume, cfg)
