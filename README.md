@@ -15,6 +15,30 @@ trade log that records *why* each trade was made and *what would prove it wrong*
 
 ---
 
+## Results so far
+
+**Short answer: it does not beat simply holding the S&P 500.**
+
+| Backtest, January 2012 to December 2026 | This bot | SPY (S&P 500 fund) |
+|---|---|---|
+| Return per year | **8.0%** | **14.4%** |
+| Worst fall | -23.3% | -33.7% |
+| Yearly ups and downs (volatility) | 13.9% | 16.6% |
+| Return for the risk taken (Sharpe ratio) | 0.62 | 0.89 |
+
+- **It is calmer than the market, but not enough to make up for the lower return.** The Sharpe ratio takes risk into account, and SPY is still ahead.
+- **The real result is probably worse.** The backtest picks from today's S&P 500 members, so companies that failed are missing.
+- **Most trades end at the stop.** Of 1,632 sales, 89% hit the price stop. 43% made money, with an average win of 13.2% and an average loss of 6.9%.
+- The backtest uses momentum only. The daily bot also uses value and quality.
+
+**Daily record with pretend money.** It runs on the built-in simulator, not on Alpaca yet. The bot bought its first shares on 2 December 2026. By 24 December its $100,000 account was at $98,426 (-1.6%), while SPY rose about 0.2%. 9 of its 15 shares had been sold at the stop. That is far too short to judge. The account held only cash from 10 November to 1 December, because the first run got no prices and still used up that month's buying day.
+
+**Known error in the record.** On 15, 16, 22 and 23 December some prices were missing, and the account was valued at what the shares cost. The values on the days around them are correct.
+
+[Live dashboard](https://apiwittri2007.github.io/Trading-project/)
+
+---
+
 ## The framework, as code
 
 | Step | Rule | Where |
