@@ -102,6 +102,27 @@ def test_daily_run_respects_limits(synthetic, cfg, tmp_path):
     assert len(State(tmp_path).trades()) == n_trades
 
 
+def test_empty_ranking_does_not_use_up_rebalance(synthetic, cfg, tmp_path):
+    """A run with no eligible stocks (e.g. a failed data download) must not
+    count as the month's rebalance; a retry the same day must still buy."""
+    prices, universe = synthetic
+    broker = SimBroker(100_000, 5, path=tmp_path / "acct.json")
+    no_data_cfg = {**cfg, "universe": {**cfg["universe"], "min_adv_usd": 1e15}}
+    run_day(cfg=no_data_cfg, prices=prices, universe=universe, fundamentals=None,
+            benchmark_close=400.0, broker=broker, state=State(tmp_path))
+    state = State(tmp_path)
+    assert state.meta.get("eligible") == 0
+    assert not state.meta.get("last_rebalance")
+    assert len(state.positions) == 0
+
+    ok_cfg = {**cfg, "universe": {**cfg["universe"], "min_adv_usd": 1_000_000}}
+    run_day(cfg=ok_cfg, prices=prices, universe=universe, fundamentals=None,
+            benchmark_close=400.0, broker=broker, state=State(tmp_path))
+    state = State(tmp_path)
+    assert len(state.positions) > 0
+    assert state.meta["last_rebalance"] == prices["close"].index[-1].strftime("%Y-%m-%d")
+
+
 def test_backtest_runs(synthetic, cfg):
     prices, universe = synthetic
     cfg = {**cfg, "universe": {**cfg["universe"], "min_adv_usd": 1_000_000},

@@ -86,6 +86,11 @@ def run_day(
 
     is_rebalance = state.meta.get("last_rebalance", "")[:7] != today_s[:7]
     already_ran_today = state.meta.get("last_run") == today_s
+    if is_rebalance and n_ranked == 0:
+        # Nothing ranked almost always means the data download failed. Don't let
+        # that run count as the month's rebalance; the next run will retry it.
+        log.warning("%s: no eligible stocks, postponing the monthly rebalance", today_s)
+        is_rebalance = False
     log.info("%s: %d eligible, rebalance=%s, broker=%s", today_s, n_ranked, is_rebalance, broker.name)
 
     # ---- Reconcile with the broker ---------------------------------------
@@ -151,7 +156,9 @@ def run_day(
     # ---- Step 4: monthly rebalance buys ----------------------------------
     acct = broker.account()
     equity = acct["equity"]
-    if is_rebalance and not already_ran_today:
+    # last_rebalance (set below) is what stops a same-day re-run from buying twice,
+    # so a retry after a postponed rebalance can still buy.
+    if is_rebalance:
         cash = acct["cash"] - p["min_cash_pct"] * equity
         sector_value: dict[str, float] = {}
         for sym, pos in state.positions.items():
